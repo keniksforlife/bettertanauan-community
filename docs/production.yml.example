@@ -1,0 +1,83 @@
+# Disabled. Review the migration and exact repository guard before activation.
+name: Publish protected main
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: bettertanauan-production
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.repository == 'keniksforlife/bettertanauan-community' && github.ref_protected && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.24.0'
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          npm ci --ignore-scripts --no-audit --no-fund
+          ./node_modules/.bin/playwright-core install --with-deps chromium
+          export CHROMIUM_PATH="$(node --input-type=module -e 'import {chromium} from "playwright-core"; console.log(chromium.executablePath())')"
+          test -x "$CHROMIUM_PATH"
+          npm run lint
+          npm test
+          npm run test:print
+          find dist-live -type f -print0 | sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/before"
+          npm run build:live
+          find dist-live -type f -print0 | sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/after"
+          diff -u "$RUNNER_TEMP/before" "$RUNNER_TEMP/after"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public-site
+          path: dist-live/
+          if-no-files-found: error
+          retention-days: 1
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    environment: production
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: public-site
+          path: site
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.24.0'
+      - name: Inspect payload and prepare CLI without credentials
+        run: |
+          find site -mindepth 1 ! -type d ! -type f -print | (! grep .)
+          find site -type f -printf '%P\n' | LC_ALL=C sort > "$RUNNER_TEMP/actual"
+          printf '%s\n' 404.html _headers about-tanauan/fil/index.html about-tanauan/index.html about-tanauan/photos/assumption-church-2025-{1280,640}.webp about-tanauan/photos/church-historical-marker-2025-640.webp index.html robots.txt sitemap.xml | LC_ALL=C sort > "$RUNNER_TEMP/expected"
+          diff -u "$RUNNER_TEMP/expected" "$RUNNER_TEMP/actual"
+          npm install --prefix "$RUNNER_TEMP/cli" --ignore-scripts --no-audit --no-fund --save-exact wrangler@4.177.0
+          "$RUNNER_TEMP/cli/node_modules/.bin/wrangler" --version
+      - name: Confirm protected tip
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+      - name: Deploy only static files
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          cd "$RUNNER_TEMP"
+          ./cli/node_modules/.bin/wrangler pages deploy "$GITHUB_WORKSPACE/site" --project-name=bettertanauan-leyte --branch=main --commit-hash="$GITHUB_SHA"
+      - name: Verify production bytes
+        run: |
+          for path in / /about-tanauan/ /about-tanauan/fil/; do
+            curl --fail --silent --show-error --retry 4 "https://bettertanauan-leyte.pages.dev$path?rev=$GITHUB_SHA" > "$RUNNER_TEMP/page"
+            cmp "$RUNNER_TEMP/page" "site${path}index.html"
+          done

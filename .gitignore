@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.zip
+.env*
+*.local
+test-results/
+*.draft.*
+.DS_Store
+dist-live/
+dist-sample/
+dist-reviewed/
+*.roster.json
+*.ledger.json

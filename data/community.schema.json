@@ -1,0 +1,1294 @@
+{
+  "type": "object",
+  "required": [
+    "psgc",
+    "edition",
+    "census",
+    "profiles",
+    "sources",
+    "cards",
+    "window",
+    "schools",
+    "election"
+  ],
+  "properties": {
+    "psgc": {
+      "const": "0803748000"
+    },
+    "edition": {
+      "const": "2025-07-31"
+    },
+    "census": {
+      "const": 2024
+    },
+    "profiles": {
+      "type": "array",
+      "minItems": 54,
+      "maxItems": 54,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "code",
+          "category",
+          "population",
+          "venues"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^0803748[0-9]{3}$"
+          },
+          "category": {
+            "enum": [
+              "Rural",
+              "Urban"
+            ]
+          },
+          "population": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "venues": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 2,
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "page"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "page": {
+                  "enum": [
+                    63,
+                    64,
+                    65,
+                    66
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "object",
+      "required": [
+        "psgc",
+        "venues",
+        "court",
+        "church",
+        "lcr",
+        "civil",
+        "needs",
+        "help",
+        "power",
+        "area",
+        "jobs",
+        "evsu",
+        "program",
+        "bnrs",
+        "bnform",
+        "campus",
+        "dep8",
+        "dep",
+        "census",
+        "yak",
+        "providers",
+        "clinic",
+        "select",
+        "lhio",
+        "senior",
+        "pwd",
+        "national",
+        "idsteps",
+        "alert",
+        "post",
+        "ble",
+        "nid20",
+        "nid21",
+        "oeo",
+        "voteRules",
+        "pia",
+        "lmwd",
+        "district",
+        "packet",
+        "changes",
+        "national911",
+        "unified",
+        "hazard",
+        "planning",
+        "mswdo",
+        "aidReview"
+      ],
+      "properties": {
+        "psgc": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://psa.gov.ph/classification/psgc/barangays/0803748000"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "venues": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/2025NLE_FTSLOCAL/REG8/LEYTE.pdf"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "court": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://sc.judiciary.gov.ph/leyte-municipal-trial-court-mtc-tanauan/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "church": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-tanauan-leyte/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "lcr": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://psa.gov.ph/lcr-directory/eastern-visayas"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "civil": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://psa.gov.ph/civilregistration/facts"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "needs": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://fo8.dswd.gov.ph/cis-assistance-requirements/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-14"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "help": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://fo8.dswd.gov.ph/assistance-to-individuals-with-crisis-intervention/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "power": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://dorelco.com.ph/?page_id=141"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "area": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://dorelco.com.ph/wp-content/uploads/2024/07/Promulgated-0724-2024-Order-2024-078-RC-25June2024.pdf#page=2"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": "2024-06-25"
+            }
+          }
+        },
+        "jobs": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://philjobnet.gov.ph/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "evsu": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://apps.evsu.edu.ph/admissions"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "program": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://tanauan.evsu.edu.ph/undergraduate-programs/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "bnrs": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://bnrs.dti.gov.ph/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "bnform": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://bnrs.dti.gov.ph/pdf/registration/annex_b.pdf#page=1"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "campus": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://tanauan.evsu.edu.ph/contact-us/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "dep8": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://region8.deped.gov.ph/wp-content/uploads/2025/04/Apil-8-BID-DOCS-2025-LTE-SME.pdf#page=52"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "dep": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://www.deped.gov.ph/wp-content/uploads/Annex-C-Allocation-List-6.pdf#page=172"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "census": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://rsso08.psa.gov.ph/system/files/attachment-dir/2024POPCEN_Tanauan.pdf#page=3"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": "2025-12-29"
+            }
+          }
+        },
+        "yak": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=113"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": "2026-09-30"
+            }
+          }
+        },
+        "providers": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "clinic": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://www.philhealth.gov.ph/circulars/2026/PC2026-0025.pdf#page=90"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "select": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://www.philhealth.gov.ph/advisories/2025/PA2025-0071.pdf#page=1"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "lhio": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://www.philhealth.gov.ph/about_us/directory/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "senior": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://www.philhealth.gov.ph/members/senior/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "pwd": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://ncda.gov.ph/2026/09/09/institutionalization-and-implementation-of-a-unified-persons-with-disabilities-identification-system-administrative-order-no-001-series-of-2026/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "national": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://national-id.gov.ph/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "idsteps": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://psa.gov.ph/content/more-filipinos-download-use-digital-national-ld-transactions"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": "2024-11-25"
+            }
+          }
+        },
+        "alert": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://psa.gov.ph/content/public-advisory-138"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": "2026-12-09"
+            }
+          }
+        },
+        "post": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://phlpost.gov.ph/post-office-locator/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "ble": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://ble.dole.gov.ph/about-philjobnet/"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "nid20": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://www.nid.deped.gov.ph/public-dashboard/region/Region%20VIII/division/Leyte?page=20"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "nid21": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "title",
+            "checked",
+            "published"
+          ],
+          "properties": {
+            "url": {
+              "const": "https://nid.deped.gov.ph/public-dashboard/region/Region%20VIII/division/Leyte?page=21"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "checked": {
+              "const": "2026-12-13"
+            },
+            "published": {
+              "const": null
+            }
+          }
+        },
+        "oeo": {
+          "const": {
+            "title": "COMELEC • Region VIII, Tanauan, Leyte",
+            "url": "https://www.comelec.gov.ph/?r=ContactInformation%2FFieldOffices%2FCityMunicipalOffices%2Fregion8offices",
+            "checked": "2026-12-13",
+            "published": "2026-03-13"
+          }
+        },
+        "voteRules": {
+          "const": {
+            "title": "COMELEC • Resolution 11294, §3, p. 2 (PDF)",
+            "url": "https://www.comelec.gov.ph/php-tpls-attachments/2028NLE/Resolutions/com_res_11294.pdf#page=2",
+            "checked": "2026-12-13",
+            "published": null
+          }
+        },
+        "pia": {
+          "const": {
+            "title": "PIA • COMELEC registration notice",
+            "url": "https://pia.gov.ph/news/comelec-resumes-voter-registration-for-2028-polls-on-nov-10/",
+            "checked": "2026-12-13",
+            "published": "2026-11-04"
+          }
+        },
+        "lmwd": {
+          "const": {
+            "title": "LMWD • Citizen’s Charter §§1, 2, 7",
+            "url": "https://lmwd.gov.ph/Website/?page_id=149",
+            "checked": "2026-12-13",
+            "published": null
+          }
+        },
+        "district": {
+          "const": {
+            "title": "LMWD • District updates",
+            "url": "https://lmwd.gov.ph/Website/",
+            "checked": "2026-12-13",
+            "published": null
+          }
+        },
+        "packet": {
+          "const": {
+            "title": "Tanauan, Leyte • 2024 waste record, §§8–10.2, p. 11 (PDF)",
+            "url": "https://carloloreto.com.ph/wp-content/uploads/2024/12/ITEM-NO.-03.pdf#page=11",
+            "checked": "2026-12-13",
+            "published": null
+          }
+        },
+        "changes": {
+          "const": {
+            "title": "Tanauan, Leyte • §11.2, p. 12 (PDF)",
+            "url": "https://carloloreto.com.ph/wp-content/uploads/2024/12/ITEM-NO.-03.pdf#page=12",
+            "checked": "2026-12-13",
+            "published": null
+          }
+        },
+        "national911": {
+          "const": {
+            "title": "PH Emergency Hotlines • 911",
+            "url": "https://ehotlines.e.gov.ph/",
+            "checked": "2026-12-13",
+            "published": null
+          }
+        },
+        "unified": {
+          "const": {
+            "title": "DILG via PIA • Unified 911, Leyte",
+            "url": "https://pia.gov.ph/press-release/dilg-four-new-unified-911-command-centers-now-fully-operational/",
+            "checked": "2026-12-13",
+            "published": "2026-06-05"
+          }
+        },
+        "hazard": {
+          "const": {
+            "title": "GeoRiskPH • About HazardHunterPH",
+            "url": "https://hazardhunter.georisk.gov.ph/about-hazardhunterph",
+            "checked": "2026-12-13",
+            "published": null
+          }
+        },
+        "planning": {
+          "const": {
+            "title": "GeoRiskPH • HazardHunterPH map",
+            "url": "https://hazardhunter.georisk.gov.ph/map",
+            "checked": "2026-12-13",
+            "published": null
+          }
+        },
+        "mswdo": {
+          "const": {
+            "title": "Tanauan, Leyte • Ordinance 2024-19, Sec. 4 (PDF p. 6)",
+            "url": "https://carloloreto.com.ph/wp-content/uploads/2024/12/ITEM-NO.-02.pdf#page=6",
+            "checked": "2026-12-14",
+            "published": null
+          }
+        },
+        "aidReview": {
+          "const": {
+            "title": "Leyte • Provincial Board minutes, 11 Dec 2024 (PDF p. 7)",
+            "url": "https://carloloreto.com.ph/wp-content/uploads/2025/01/MINUTES-DEC.-112024.pdf#page=7",
+            "checked": "2026-12-14",
+            "published": null
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "cards": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 15,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "provider",
+          "topic",
+          "keywords",
+          "summary",
+          "note",
+          "refs",
+          "action"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "topic": {
+            "type": "object",
+            "required": [
+              "en",
+              "fil"
+            ],
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fil": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "keywords": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "object",
+            "required": [
+              "en",
+              "fil"
+            ],
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fil": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "note": {
+            "type": "object",
+            "required": [
+              "en",
+              "fil"
+            ],
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fil": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "refs": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 5,
+            "items": {
+              "enum": [
+                "psgc",
+                "venues",
+                "court",
+                "church",
+                "lcr",
+                "civil",
+                "needs",
+                "help",
+                "power",
+                "area",
+                "jobs",
+                "evsu",
+                "program",
+                "bnrs",
+                "bnform",
+                "campus",
+                "dep8",
+                "dep",
+                "census",
+                "yak",
+                "providers",
+                "clinic",
+                "select",
+                "lhio",
+                "senior",
+                "pwd",
+                "national",
+                "idsteps",
+                "alert",
+                "post",
+                "ble",
+                "oeo",
+                "voteRules",
+                "pia",
+                "lmwd",
+                "district",
+                "packet",
+                "changes",
+                "national911",
+                "unified",
+                "hazard",
+                "planning",
+                "mswdo",
+                "aidReview"
+              ]
+            }
+          },
+          "action": {
+            "type": "object",
+            "required": [
+              "en",
+              "fil"
+            ],
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fil": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "window": {
+      "const": {
+        "source": "evsu",
+        "starts": "2026-11-16T14:00:00+08:00",
+        "ends": "2027-01-05T17:00:00+08:00",
+        "zone": "Asia/Manila"
+      }
+    },
+    "schools": {
+      "type": "array",
+      "minItems": 26,
+      "maxItems": 26,
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "id",
+          "name",
+          "ref"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^0803748[0-9]{3}$"
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^(1219[0-9]{2}|1915(16|21|22))$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ref": {
+            "enum": [
+              "nid20",
+              "nid21"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "election": {
+      "const": {
+        "code": "0803748040",
+        "address": "MDRRMO Building, Real Street, Barangay Buntay, Tanauan, Leyte",
+        "email": "leyte.tanauan@comelec.gov.ph",
+        "localHours": null,
+        "localSchedule": null,
+        "starts": "2026-11-10",
+        "through": "2027-07-30",
+        "excluded": [
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01",
+          "2027-03-25",
+          "2027-03-26",
+          "2027-03-27"
+        ]
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,1503 @@
+{
+  "psgc": "0803748000",
+  "edition": "2025-07-31",
+  "census": 2024,
+  "profiles": [
+    {
+      "name": "Ada",
+      "code": "0803748001",
+      "category": "Rural",
+      "population": 403,
+      "venues": [
+        {
+          "name": "ADA BRGY HALL",
+          "page": 63
+        }
+      ]
+    },
+    {
+      "name": "Amanluran",
+      "code": "0803748002",
+      "category": "Rural",
+      "population": 492,
+      "venues": [
+        {
+          "name": "AMANLURAN ELEMENTARY SCHOOL",
+          "page": 63
+        }
+      ]
+    },
+    {
+      "name": "Arado",
+      "code": "0803748003",
+      "category": "Rural",
+      "population": 404,
+      "venues": [
+        {
+          "name": "ARADO ELEMENTARY SCHOOL",
+          "page": 63
+        }
+      ]
+    },
+    {
+      "name": "Atipolo",
+      "code": "0803748004",
+      "category": "Rural",
+      "population": 939,
+      "venues": [
+        {
+          "name": "ATIPOLO ELEMENTARY SCHOOL",
+          "page": 63
+        }
+      ]
+    },
+    {
+      "name": "Balud",
+      "code": "0803748005",
+      "category": "Rural",
+      "population": 219,
+      "venues": [
+        {
+          "name": "BALUD PRIMARY SCHOOL",
+          "page": 63
+        }
+      ]
+    },
+    {
+      "name": "Bangon",
+      "code": "0803748006",
+      "category": "Rural",
+      "population": 870,
+      "venues": [
+        {
+          "name": "BANGON BARANGAY HALL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Bantagan",
+      "code": "0803748007",
+      "category": "Rural",
+      "population": 430,
+      "venues": [
+        {
+          "name": "BANTAGAN BRGY HALL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Baras",
+      "code": "0803748008",
+      "category": "Rural",
+      "population": 485,
+      "venues": [
+        {
+          "name": "BARAS BRGY HALL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Binolo",
+      "code": "0803748009",
+      "category": "Rural",
+      "population": 394,
+      "venues": [
+        {
+          "name": "BINOLO BRGY HALL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Binongto-an",
+      "code": "0803748010",
+      "category": "Rural",
+      "population": 571,
+      "venues": [
+        {
+          "name": "BINONGTOAN ELEMENTARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Bislig",
+      "code": "0803748011",
+      "category": "Rural",
+      "population": 2103,
+      "venues": [
+        {
+          "name": "BISLIG ELEMENTARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Cabalagnan",
+      "code": "0803748012",
+      "category": "Rural",
+      "population": 542,
+      "venues": [
+        {
+          "name": "CABALAGNAN PRIMARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Cabarasan Guti",
+      "code": "0803748013",
+      "category": "Rural",
+      "population": 407,
+      "venues": [
+        {
+          "name": "CABARASAN GUTI BRGY HALL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Cabonga-an",
+      "code": "0803748014",
+      "category": "Rural",
+      "population": 375,
+      "venues": [
+        {
+          "name": "CABONGA-AN BRGY HALL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Cabuynan",
+      "code": "0803748015",
+      "category": "Rural",
+      "population": 3070,
+      "venues": [
+        {
+          "name": "CABUYNAN ELEMENTARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Cahumayhumayan",
+      "code": "0803748016",
+      "category": "Rural",
+      "population": 859,
+      "venues": [
+        {
+          "name": "CAHUMAYHUMAYAN ELEMENTARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Calogcog",
+      "code": "0803748017",
+      "category": "Rural",
+      "population": 959,
+      "venues": [
+        {
+          "name": "CALOGCOG ELEMENTARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Calsadahay",
+      "code": "0803748018",
+      "category": "Rural",
+      "population": 1076,
+      "venues": [
+        {
+          "name": "CALSADAHAY ELEMENTARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Camire",
+      "code": "0803748019",
+      "category": "Rural",
+      "population": 780,
+      "venues": [
+        {
+          "name": "CAMIRE ELEMENTARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Canbalisara",
+      "code": "0803748020",
+      "category": "Rural",
+      "population": 707,
+      "venues": [
+        {
+          "name": "CANBALISARA ELEMENTARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Catigbian",
+      "code": "0803748021",
+      "category": "Rural",
+      "population": 237,
+      "venues": [
+        {
+          "name": "CATIGBIAN BARANGAY HALL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Catmon",
+      "code": "0803748022",
+      "category": "Rural",
+      "population": 1226,
+      "venues": [
+        {
+          "name": "CATMON ELEMENTARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Cogon",
+      "code": "0803748023",
+      "category": "Rural",
+      "population": 750,
+      "venues": [
+        {
+          "name": "COGON ELEMENTARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Guindag-an",
+      "code": "0803748024",
+      "category": "Rural",
+      "population": 1114,
+      "venues": [
+        {
+          "name": "GUINDAG-AN ELEMENTARY SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Guingawan",
+      "code": "0803748025",
+      "category": "Rural",
+      "population": 820,
+      "venues": [
+        {
+          "name": "GUINGAUAN PRIMARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Hilagpad",
+      "code": "0803748026",
+      "category": "Rural",
+      "population": 403,
+      "venues": [
+        {
+          "name": "HILAGPAD BARANGAY HALL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Lapay",
+      "code": "0803748028",
+      "category": "Rural",
+      "population": 812,
+      "venues": [
+        {
+          "name": "LAPAY ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Limbuhan Daku",
+      "code": "0803748029",
+      "category": "Rural",
+      "population": 610,
+      "venues": [
+        {
+          "name": "LIMBUHAN ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Limbuhan Guti",
+      "code": "0803748030",
+      "category": "Rural",
+      "population": 837,
+      "venues": [
+        {
+          "name": "LIMBUHAN GUTI BARANGAY HALL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Linao",
+      "code": "0803748031",
+      "category": "Rural",
+      "population": 583,
+      "venues": [
+        {
+          "name": "KALAHI CIDSS SCHOOL BUILDING",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Magay",
+      "code": "0803748032",
+      "category": "Rural",
+      "population": 741,
+      "venues": [
+        {
+          "name": "MAGAY BARANGAY, MULTI PURPOSE HALL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Maghulod",
+      "code": "0803748033",
+      "category": "Rural",
+      "population": 604,
+      "venues": [
+        {
+          "name": "MAGHULOD ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Malaguicay",
+      "code": "0803748034",
+      "category": "Rural",
+      "population": 1272,
+      "venues": [
+        {
+          "name": "MALAGUICAY ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Maribi",
+      "code": "0803748035",
+      "category": "Rural",
+      "population": 1483,
+      "venues": [
+        {
+          "name": "MARIBI ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Mohon",
+      "code": "0803748036",
+      "category": "Rural",
+      "population": 1223,
+      "venues": [
+        {
+          "name": "MOHON ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Pago",
+      "code": "0803748037",
+      "category": "Rural",
+      "population": 4129,
+      "venues": [
+        {
+          "name": "BARANGAY HEALTH CENTER",
+          "page": 65
+        },
+        {
+          "name": "PAGO EVACUATION CENTER",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Pasil",
+      "code": "0803748038",
+      "category": "Rural",
+      "population": 453,
+      "venues": [
+        {
+          "name": "PASIL ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Pikas",
+      "code": "0803748039",
+      "category": "Rural",
+      "population": 758,
+      "venues": [
+        {
+          "name": "PICAS ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Buntay",
+      "code": "0803748040",
+      "category": "Rural",
+      "population": 827,
+      "venues": [
+        {
+          "name": "TANAUAN I CENTRAL SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Canramos",
+      "code": "0803748041",
+      "category": "Rural",
+      "population": 3347,
+      "venues": [
+        {
+          "name": "TANAUAN II CENTRAL SCHOOL",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "name": "Licod",
+      "code": "0803748042",
+      "category": "Rural",
+      "population": 1170,
+      "venues": [
+        {
+          "name": "LICOD EVACUATION CENTER",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "San Miguel",
+      "code": "0803748043",
+      "category": "Rural",
+      "population": 1358,
+      "venues": [
+        {
+          "name": "OLD NACEDA BLDG.",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Salvador",
+      "code": "0803748044",
+      "category": "Rural",
+      "population": 1262,
+      "venues": [
+        {
+          "name": "SALVADOR ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "San Isidro",
+      "code": "0803748045",
+      "category": "Rural",
+      "population": 977,
+      "venues": [
+        {
+          "name": "SAN ISIDRO ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "San Roque",
+      "code": "0803748046",
+      "category": "Rural",
+      "population": 3542,
+      "venues": [
+        {
+          "name": "SAN ROQUE ELEM. SCHOOL",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "name": "San Victor",
+      "code": "0803748047",
+      "category": "Rural",
+      "population": 1256,
+      "venues": [
+        {
+          "name": "SAN VICTOR ELEMENTARY SCHOOL",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "name": "Santa Cruz",
+      "code": "0803748048",
+      "category": "Rural",
+      "population": 708,
+      "venues": [
+        {
+          "name": "STA CRUZ PRIMARY SCHOOL",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "name": "Santa Elena",
+      "code": "0803748049",
+      "category": "Rural",
+      "population": 1330,
+      "venues": [
+        {
+          "name": "STA. ELENA ELEMENTARY SCHOOL",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "name": "Santo Niño Pob.",
+      "code": "0803748050",
+      "category": "Urban",
+      "population": 3653,
+      "venues": [
+        {
+          "name": "STO NIÑO ELEMENTARY SCHOOL",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "name": "Solano",
+      "code": "0803748051",
+      "category": "Rural",
+      "population": 631,
+      "venues": [
+        {
+          "name": "SOLANO BARANGAY HALL",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "name": "Talolora",
+      "code": "0803748052",
+      "category": "Rural",
+      "population": 931,
+      "venues": [
+        {
+          "name": "TALOLORA ELEMENTARY SCHOOL",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "name": "Tugop",
+      "code": "0803748053",
+      "category": "Rural",
+      "population": 1111,
+      "venues": [
+        {
+          "name": "TUGOP ELEMENTARY SCHOOL",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "name": "Kiling",
+      "code": "0803748054",
+      "category": "Rural",
+      "population": 1244,
+      "venues": [
+        {
+          "name": "KILING ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "name": "Sacme",
+      "code": "0803748055",
+      "category": "Rural",
+      "population": 2725,
+      "venues": [
+        {
+          "name": "SACME ELEMENTARY SCHOOL",
+          "page": 65
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "psgc": {
+      "title": "PSA • PSGC, Tanauan, Leyte • 31 July 2025",
+      "url": "https://psa.gov.ph/classification/psgc/barangays/0803748000",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "venues": {
+      "title": "COMELEC • May 2025 final testing and sealing • Leyte PDF",
+      "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/2025NLE_FTSLOCAL/REG8/LEYTE.pdf",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "court": {
+      "title": "Supreme Court • Municipal Trial Court, Tanauan, Leyte",
+      "url": "https://sc.judiciary.gov.ph/leyte-municipal-trial-court-mtc-tanauan/",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "church": {
+      "title": "NHCP • Church of Tanauan, Leyte • 1949 marker",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-tanauan-leyte/",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "lcr": {
+      "title": "PSA • Eastern Visayas civil registrars",
+      "url": "https://psa.gov.ph/lcr-directory/eastern-visayas",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "civil": {
+      "title": "PSA • Civil Registration Facts",
+      "url": "https://psa.gov.ph/civilregistration/facts",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "needs": {
+      "title": "DSWD VIII • CIS / AICS requirements",
+      "url": "https://fo8.dswd.gov.ph/cis-assistance-requirements/",
+      "checked": "2026-12-14",
+      "published": null
+    },
+    "help": {
+      "title": "DSWD VIII • Crisis intervention",
+      "url": "https://fo8.dswd.gov.ph/assistance-to-individuals-with-crisis-intervention/",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "power": {
+      "title": "DORELCO • Contact",
+      "url": "https://dorelco.com.ph/?page_id=141",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "area": {
+      "title": "ERC • Order 2024-078 RC, 25 June 2024, p. 2 (PDF)",
+      "url": "https://dorelco.com.ph/wp-content/uploads/2024/07/Promulgated-0724-2024-Order-2024-078-RC-25June2024.pdf#page=2",
+      "checked": "2026-12-13",
+      "published": "2024-06-25"
+    },
+    "jobs": {
+      "title": "DOLE • PhilJobNet",
+      "url": "https://philjobnet.gov.ph/",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "evsu": {
+      "title": "EVSU • College admissions, 2027–28",
+      "url": "https://apps.evsu.edu.ph/admissions",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "program": {
+      "title": "EVSU Tanauan • Undergraduate programs",
+      "url": "https://tanauan.evsu.edu.ph/undergraduate-programs/",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "bnrs": {
+      "title": "DTI • Business Name Registration System",
+      "url": "https://bnrs.dti.gov.ph/",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "bnform": {
+      "title": "DTI • Sole proprietorship, 2018 form (PDF)",
+      "url": "https://bnrs.dti.gov.ph/pdf/registration/annex_b.pdf#page=1",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "campus": {
+      "title": "EVSU Tanauan • Campus address",
+      "url": "https://tanauan.evsu.edu.ph/contact-us/",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "dep8": {
+      "title": "DepEd VIII • 2025 school table (PDF)",
+      "url": "https://region8.deped.gov.ph/wp-content/uploads/2025/04/Apil-8-BID-DOCS-2025-LTE-SME.pdf#page=52",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "dep": {
+      "title": "DepEd • Leyte allocation list, Annex C (PDF)",
+      "url": "https://www.deped.gov.ph/wp-content/uploads/Annex-C-Allocation-List-6.pdf#page=172",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "census": {
+      "url": "https://rsso08.psa.gov.ph/system/files/attachment-dir/2024POPCEN_Tanauan.pdf#page=3",
+      "title": "PSA VIII • 2024 POPCEN, Table 4, p. 3 (PDF)",
+      "published": "2025-12-29",
+      "checked": "2026-12-13"
+    },
+    "yak": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=113",
+      "title": "PhilHealth • YAKAP, row 2944, p. 113 (PDF)",
+      "published": "2026-09-30",
+      "checked": "2026-12-13"
+    },
+    "providers": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/",
+      "title": "PhilHealth • Accredited facilities",
+      "published": null,
+      "checked": "2026-12-13"
+    },
+    "clinic": {
+      "url": "https://www.philhealth.gov.ph/circulars/2026/PC2026-0025.pdf#page=90",
+      "title": "PhilHealth • Circular 2026-0025, Annex G, p. 90 (PDF)",
+      "published": null,
+      "checked": "2026-12-13"
+    },
+    "select": {
+      "url": "https://www.philhealth.gov.ph/advisories/2025/PA2025-0071.pdf#page=1",
+      "title": "PhilHealth • Advisory 2025-0071 (PDF)",
+      "published": null,
+      "checked": "2026-12-13"
+    },
+    "lhio": {
+      "url": "https://www.philhealth.gov.ph/about_us/directory/",
+      "title": "PhilHealth • Region VIII, Tacloban LHIO",
+      "published": null,
+      "checked": "2026-12-13"
+    },
+    "senior": {
+      "url": "https://www.philhealth.gov.ph/members/senior/",
+      "title": "PhilHealth • Senior citizens",
+      "published": null,
+      "checked": "2026-12-13"
+    },
+    "pwd": {
+      "url": "https://ncda.gov.ph/2026/09/09/institutionalization-and-implementation-of-a-unified-persons-with-disabilities-identification-system-administrative-order-no-001-series-of-2026/",
+      "title": "NCDA • Administrative Order 001, series of 2026",
+      "published": null,
+      "checked": "2026-12-13"
+    },
+    "national": {
+      "url": "https://national-id.gov.ph/",
+      "title": "PSA • Digital National ID",
+      "published": null,
+      "checked": "2026-12-13"
+    },
+    "idsteps": {
+      "url": "https://psa.gov.ph/content/more-filipinos-download-use-digital-national-ld-transactions",
+      "title": "PSA • Digital National ID access",
+      "published": "2024-11-25",
+      "checked": "2026-12-13"
+    },
+    "alert": {
+      "url": "https://psa.gov.ph/content/public-advisory-138",
+      "title": "PSA • National ID fraud advisory",
+      "published": "2026-12-09",
+      "checked": "2026-12-13"
+    },
+    "post": {
+      "url": "https://phlpost.gov.ph/post-office-locator/",
+      "title": "PHLPost • Leyte, Tanauan",
+      "published": null,
+      "checked": "2026-12-13"
+    },
+    "ble": {
+      "url": "https://ble.dole.gov.ph/about-philjobnet/",
+      "title": "DOLE • About PhilJobNet",
+      "published": null,
+      "checked": "2026-12-13"
+    },
+    "nid20": {
+      "title": "DepEd • Leyte, p. 20",
+      "url": "https://www.nid.deped.gov.ph/public-dashboard/region/Region%20VIII/division/Leyte?page=20",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "nid21": {
+      "title": "DepEd • Leyte, p. 21",
+      "url": "https://nid.deped.gov.ph/public-dashboard/region/Region%20VIII/division/Leyte?page=21",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "oeo": {
+      "title": "COMELEC • Region VIII, Tanauan, Leyte",
+      "url": "https://www.comelec.gov.ph/?r=ContactInformation%2FFieldOffices%2FCityMunicipalOffices%2Fregion8offices",
+      "checked": "2026-12-13",
+      "published": "2026-03-13"
+    },
+    "voteRules": {
+      "title": "COMELEC • Resolution 11294, §3, p. 2 (PDF)",
+      "url": "https://www.comelec.gov.ph/php-tpls-attachments/2028NLE/Resolutions/com_res_11294.pdf#page=2",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "pia": {
+      "title": "PIA • COMELEC registration notice",
+      "url": "https://pia.gov.ph/news/comelec-resumes-voter-registration-for-2028-polls-on-nov-10/",
+      "checked": "2026-12-13",
+      "published": "2026-11-04"
+    },
+    "lmwd": {
+      "title": "LMWD • Citizen’s Charter §§1, 2, 7",
+      "url": "https://lmwd.gov.ph/Website/?page_id=149",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "district": {
+      "title": "LMWD • District updates",
+      "url": "https://lmwd.gov.ph/Website/",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "packet": {
+      "title": "Tanauan, Leyte • 2024 waste record, §§8–10.2, p. 11 (PDF)",
+      "url": "https://carloloreto.com.ph/wp-content/uploads/2024/12/ITEM-NO.-03.pdf#page=11",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "changes": {
+      "title": "Tanauan, Leyte • §11.2, p. 12 (PDF)",
+      "url": "https://carloloreto.com.ph/wp-content/uploads/2024/12/ITEM-NO.-03.pdf#page=12",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "national911": {
+      "title": "PH Emergency Hotlines • 911",
+      "url": "https://ehotlines.e.gov.ph/",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "unified": {
+      "title": "DILG via PIA • Unified 911, Leyte",
+      "url": "https://pia.gov.ph/press-release/dilg-four-new-unified-911-command-centers-now-fully-operational/",
+      "checked": "2026-12-13",
+      "published": "2026-06-05"
+    },
+    "hazard": {
+      "title": "GeoRiskPH • About HazardHunterPH",
+      "url": "https://hazardhunter.georisk.gov.ph/about-hazardhunterph",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "planning": {
+      "title": "GeoRiskPH • HazardHunterPH map",
+      "url": "https://hazardhunter.georisk.gov.ph/map",
+      "checked": "2026-12-13",
+      "published": null
+    },
+    "mswdo": {
+      "title": "Tanauan, Leyte • Ordinance 2024-19, Sec. 4 (PDF p. 6)",
+      "url": "https://carloloreto.com.ph/wp-content/uploads/2024/12/ITEM-NO.-02.pdf#page=6",
+      "checked": "2026-12-14",
+      "published": null
+    },
+    "aidReview": {
+      "title": "Leyte • Provincial Board minutes, 11 Dec 2024 (PDF p. 7)",
+      "url": "https://carloloreto.com.ph/wp-content/uploads/2025/01/MINUTES-DEC.-112024.pdf#page=7",
+      "checked": "2026-12-14",
+      "published": null
+    }
+  },
+  "cards": [
+    {
+      "id": "register",
+      "provider": "Local Civil Registrar • Tanauan",
+      "topic": {
+        "en": "Register a birth",
+        "fil": "Iparehistro ang kapanganakan"
+      },
+      "keywords": "birth registration newborn bagong panganak rehistro sanggol anak late civil registry",
+      "summary": {
+        "en": "PSA generally requires registration within 30 days in the city or municipality where the birth occurred. For a birth in Tanauan, Leyte, look for Leyte-Tanauan in the registrar directory.",
+        "fil": "Karaniwang kailangang magparehistro sa loob ng 30 araw sa lungsod o bayang sinilangan. Kung sa Tanauan, Leyte ipinanganak, hanapin ang Leyte-Tanauan sa direktoryo."
+      },
+      "note": {
+        "en": "Ask the registrar about local documents and fees, late registration or exceptions. For an existing PSA record, use the copy guide instead.",
+        "fil": "Itanong sa rehistro ang lokal na dokumento at bayad, huling pagpaparehistro o mga eksepsiyon. Para sa kopya ng dati nang tala, gamitin ang gabay sa PSA."
+      },
+      "refs": [
+        "lcr",
+        "civil"
+      ],
+      "action": {
+        "en": "Find the registrar",
+        "fil": "Hanapin ang rehistro"
+      }
+    },
+    {
+      "id": "help",
+      "provider": "Tanauan MSWDO • DSWD VIII",
+      "topic": {
+        "en": "Ask for crisis assistance",
+        "fil": "Humingi ng tulong sa krisis"
+      },
+      "keywords": "aics medical ayuda hospital libing ospital pamasahe transportation burial emergency financial pinansyal edukasyon pagkain municipal social welfare development office local national assistance tulong munisipyo munisipal ayuda pinansiyal pang krisis AICS DSWD Field Office VIII",
+      "summary": {
+        "en": "Ask the Municipal Social Welfare and Development Office (MSWDO) if it is accepting requests now, who may qualify and which documents it requires. The 2024 ordinance names this office. Current intake is unconfirmed.",
+        "fil": "Itanong sa Municipal Social Welfare and Development Office (MSWDO) kung tumatanggap ngayon ng mga aplikasyon, sino ang maaaring maging kuwalipikado at anong mga dokumento ang kailangan. Ito ang tanggapang itinalaga noong 2024. Hindi pa tiyak kung bukas ang aplikasyon."
+      },
+      "note": {
+        "en": "Each office assesses requests separately. Approval from one does not guarantee help from the other. Do not enter personal details or send documents here.",
+        "fil": "Magkahiwalay ang pagsusuri ng dalawang tanggapan. Ang pag-apruba ng isa ay hindi garantiya ng tulong mula sa kabila. Huwag maglagay dito ng personal na detalye o magpadala ng dokumento."
+      },
+      "refs": [
+        "needs",
+        "mswdo",
+        "aidReview"
+      ],
+      "action": {
+        "en": "Check DSWD requirements by category",
+        "fil": "Tingnan ang mga kailangan ng DSWD ayon sa uri ng tulong"
+      }
+    },
+    {
+      "id": "power",
+      "provider": "DORELCO • Leyte",
+      "topic": {
+        "en": "Check power notices",
+        "fil": "Tingnan ang abiso sa kuryente"
+      },
+      "keywords": "brownout blackout outage power interruption electricity walang ilaw kuryente elektrisidad",
+      "summary": {
+        "en": "Tanauan is in the cooperative’s service area. Open its contact page and follow its official page link. Check the municipality, affected barangays and date on each notice.",
+        "fil": "Sakop ng kooperatiba ang Tanauan. Buksan ang pahina ng kontak at sundan ang link sa opisyal na pahina. Suriin ang bayan, barangay at petsa sa abiso."
+      },
+      "note": {
+        "en": "The listed office is in San Roque, Tolosa, Leyte. It is outside Tanauan. This guide has no live outage information or verified hotline.",
+        "fil": "Ang nakalistang opisina ay nasa San Roque, Tolosa, Leyte, sa labas ng Tanauan. Walang live na ulat ng pagkawala ng kuryente o tiyak na hotline dito."
+      },
+      "refs": [
+        "power",
+        "area"
+      ],
+      "action": {
+        "en": "Open DORELCO contact page",
+        "fil": "Buksan ang kontak ng DORELCO"
+      }
+    },
+    {
+      "id": "work",
+      "provider": "DOLE • PhilJobNet",
+      "topic": {
+        "en": "Find jobs in Leyte",
+        "fil": "Maghanap ng trabaho sa Leyte"
+      },
+      "keywords": "naghahanap ng trabaho jobs hiring vacancies employer employment job search hanapbuhay",
+      "summary": {
+        "en": "Use DOLE’s free job portal. Search for a role or skill and check the work location for Leyte. Confirm the exact town and posting date before applying.",
+        "fil": "Gamitin ang libreng portal ng DOLE. Hanapin ang posisyon o kasanayan at tingnan kung sa Leyte ang trabaho. Suriin ang bayan at petsa bago mag-aplay."
+      },
+      "note": {
+        "en": "Listings change. Check the employer and apply through the official channel. BetterTanauan does not collect résumés.",
+        "fil": "Maaaring magbago ang mga bakante. Suriin ang employer at mag-aplay sa opisyal na paraan. Walang kinokolektang résumé dito."
+      },
+      "refs": [
+        "jobs",
+        "ble"
+      ],
+      "action": {
+        "en": "Search PhilJobNet",
+        "fil": "Maghanap sa PhilJobNet"
+      }
+    },
+    {
+      "id": "study",
+      "provider": "EVSU • Tanauan Campus",
+      "topic": {
+        "en": "Explore college admission",
+        "fil": "Tingnan ang pagpasok sa kolehiyo"
+      },
+      "keywords": "college school admission university scholarship enrollment course degree kursong kurso paaralan apply aplikasyon kolehiyo",
+      "summary": {
+        "en": "Check the Tanauan campus program list, then confirm which programs are available for your application period in the university portal.",
+        "fil": "Tingnan ang mga programa ng Tanauan campus at tiyakin sa portal ng unibersidad kung alin ang tumatanggap ng aplikasyon."
+      },
+      "note": {
+        "en": "Submit only through EVSU. For the first semester of 2027–28, the university lists online submission and an in-person exam at the campus you apply to. Admission is not guaranteed.",
+        "fil": "Sa EVSU lamang magsumite. Para sa unang semestre ng 2027–28, online ang pagsusumite at personal ang pagsusulit sa napiling campus. Walang garantiya ng pagtanggap."
+      },
+      "refs": [
+        "evsu",
+        "program"
+      ],
+      "action": {
+        "en": "Check EVSU admissions",
+        "fil": "Tingnan ang aplikasyon sa EVSU"
+      }
+    },
+    {
+      "id": "business",
+      "provider": "DTI • BNRS",
+      "topic": {
+        "en": "Register a business name",
+        "fil": "Irehistro ang pangalan ng negosyo"
+      },
+      "keywords": "sole proprietor tindahan permit business name negosyo registration sari sari",
+      "summary": {
+        "en": "For a sole proprietorship, use DTI’s Business Name Registration System to search names, start a new registration or check a transaction.",
+        "fil": "Para sa negosyong iisa ang may-ari, hanapin ang pangalan, simulan ang pagpaparehistro o tingnan ang transaksiyon sa Business Name Registration System ng DTI."
+      },
+      "note": {
+        "en": "Business name registration is separate from a local permit. Confirm the current permit process and fees with the municipality of Tanauan, Leyte.",
+        "fil": "Hiwalay ang rehistro ng pangalan sa lokal na permit. Tiyakin sa munisipyo ng Tanauan, Leyte ang proseso at bayarin sa permit."
+      },
+      "refs": [
+        "bnrs",
+        "bnform"
+      ],
+      "action": {
+        "en": "Open DTI business name services",
+        "fil": "Buksan ang serbisyo ng DTI"
+      }
+    },
+    {
+      "id": "health",
+      "provider": "Municipal Health Office • Canramos",
+      "topic": {
+        "en": "Find a YAKAP clinic",
+        "fil": "Humanap ng klinika ng YAKAP"
+      },
+      "keywords": "rhu rural health unit center clinic bhw barangay health worker doctor doktor check up checkup sentro kalusugan mho philhealth konsultasyon barangay health center ospital yakap",
+      "summary": {
+        "en": "Check the current PhilHealth list before scheduling a first visit. Ask the Municipal Health Office which health station or barangay health worker serves your area.",
+        "fil": "Suriin ang pinakabagong listahan ng PhilHealth bago magpa-iskedyul. Itanong sa Municipal Health Office kung aling health station o barangay health worker ang nagsisilbi sa inyong lugar."
+      },
+      "note": {
+        "en": "Clinic schedules, walk-ins and individual coverage need confirmation. Keep health records and IDs private.",
+        "fil": "Tiyakin muna ang iskedyul, pagtanggap ng walk-in at saklaw ng benepisyo. Huwag maglagay dito ng rekord o ID."
+      },
+      "refs": [
+        "providers",
+        "yak",
+        "clinic",
+        "select",
+        "lhio"
+      ],
+      "action": {
+        "en": "Check the YAKAP directory",
+        "fil": "Suriin ang listahan ng YAKAP"
+      }
+    },
+    {
+      "id": "senior",
+      "provider": "PhilHealth • OSCA / LHIO",
+      "topic": {
+        "en": "Enroll a senior in PhilHealth",
+        "fil": "Ipatala ang senior sa PhilHealth"
+      },
+      "keywords": "matanda lolo lola senior citizen nakatatanda 60 years osca health insurance pmrf benefits benepisyo",
+      "summary": {
+        "en": "For residents aged 60 and older. Confirm your membership category first, especially if employed or already covered. Choose one of PhilHealth’s two routes.",
+        "fil": "Para sa residenteng edad 60 pataas. Tiyakin muna ang kategorya ng pagkakasapi, lalo na kung may trabaho o sakop na. Pumili ng isang paraan ng PhilHealth."
+      },
+      "note": {
+        "en": "This covers PhilHealth membership only. Ask the municipal Office for Senior Citizens Affairs about a local senior ID or other benefits. Local hours and requirements are unconfirmed.",
+        "fil": "Para lamang ito sa pagsapi sa PhilHealth. Itanong sa Office for Senior Citizens Affairs ng munisipyo ang lokal na senior ID at iba pang benepisyo. Hindi pa tiyak ang oras at mga kailangan."
+      },
+      "refs": [
+        "senior",
+        "lhio"
+      ],
+      "action": {
+        "en": "Open PhilHealth’s instructions and form",
+        "fil": "Tingnan ang gabay at form ng PhilHealth"
+      }
+    },
+    {
+      "id": "pwd",
+      "provider": "NCDA • Municipal social welfare",
+      "topic": {
+        "en": "Ask about a PWD ID",
+        "fil": "Magtanong tungkol sa PWD ID"
+      },
+      "keywords": "persons with disability pwd card pdao mswdo disability kapansanan disabled id registration renewal bagong kuha paano kumuha",
+      "summary": {
+        "en": "Start with the disability affairs focal office or Municipal Social Welfare and Development Office where you live. Under national guidance, the LGU checks applications and issues the ID.",
+        "fil": "Magsimula sa tanggapan para sa mga taong may kapansanan o Municipal Social Welfare and Development Office sa inyong bayan. Ayon sa pambansang patakaran, ang LGU ang nagsusuri at nagbibigay ng ID."
+      },
+      "note": {
+        "en": "Confirm which form, proof of residence and disability documentation apply to you. Local implementation, fees and office hours are unverified. Do not enter medical information here.",
+        "fil": "Alamin ang tamang form, katibayan ng tirahan at dokumento para sa inyong kalagayan. Hindi pa tiyak ang lokal na proseso, bayad at oras. Huwag ilagay dito ang impormasyong medikal."
+      },
+      "refs": [
+        "pwd"
+      ],
+      "action": {
+        "en": "Read NCDA’s national guidance",
+        "fil": "Basahin ang patakaran ng NCDA"
+      }
+    },
+    {
+      "id": "national",
+      "provider": "PSA • National ID",
+      "topic": {
+        "en": "Access your Digital National ID",
+        "fil": "Buksan ang Digital National ID"
+      },
+      "keywords": "national id philsys philid digital ePhilID download kunin wala pa access online identity pagkakakilanlan",
+      "summary": {
+        "en": "Already registered with the Philippine Identification System? Use a connected phone and check that the address is national-id.gov.ph. The PSA site handles the identity check.",
+        "fil": "Nakarehistro na sa Philippine Identification System? Gumamit ng teleponong may internet. Tiyaking national-id.gov.ph ang address. Sa site ng PSA lang magpatunay ng pagkakakilanlan."
+      },
+      "note": {
+        "en": "PSA warns against calls offering renewal or asking you to install apps. No ID, photo or code is needed here. The 2025 home visits in Tanauan are a past activity.",
+        "fil": "Babala ng PSA laban sa tawag na nag-aalok ng renewal o nagpapainstall ng app. Huwag maglagay ng ID, larawan o code dito. Tapos na ang mga pagbisita sa Tanauan noong 2025."
+      },
+      "refs": [
+        "national",
+        "idsteps",
+        "alert"
+      ],
+      "action": {
+        "en": "Open national-id.gov.ph",
+        "fil": "Pumunta sa national-id.gov.ph"
+      }
+    },
+    {
+      "id": "post",
+      "provider": "PHLPost • Tanauan",
+      "topic": {
+        "en": "Find the post office",
+        "fil": "Hanapin ang koreo"
+      },
+      "keywords": "post office mail sulat koreo postmaster postal liham padala package parcel package phlpost philpost constitution",
+      "summary": {
+        "en": "PHLPost lists its Tanauan acceptance office on Constitution Street, Tanauan, Leyte. In the locator, search for Leyte and check the Tanauan row.",
+        "fil": "Ayon sa PHLPost, nasa Constitution Street, Tanauan, Leyte ang tanggapan para sa pagtanggap ng padala. Hanapin ang Leyte at tingnan ang hanay ng Tanauan."
+      },
+      "note": {
+        "en": "Confirm opening hours, item restrictions, postage and pickup options with PHLPost. No barangay location or tracking service is inferred from this listing.",
+        "fil": "Tiyakin sa PHLPost ang oras, pinapayagang padala, bayad at pagkuha. Hindi matukoy mula sa tala ang barangay o serbisyo sa pagsubaybay."
+      },
+      "refs": [
+        "post"
+      ],
+      "action": {
+        "en": "Check the PHLPost locator",
+        "fil": "Tingnan ang talaan ng PHLPost"
+      }
+    },
+    {
+      "id": "voter",
+      "provider": "COMELEC • Tanauan, Leyte",
+      "topic": {
+        "en": "Register to vote or transfer your registration",
+        "fil": "Magparehistro o magpalipat bilang botante"
+      },
+      "keywords": "voter registration transfer voting election officer office OEO comelec elections register vote voters record records boto botante magparehistro rehistro pagpaparehistro palipat paglipat ilipat magpalipat lipat bagong first time saan paano",
+      "summary": {
+        "en": "For first-time registration or a transfer, file in person with the election office where you live. If you live in Tanauan, Leyte, confirm the filing venue with the local office before travelling.",
+        "fil": "Para sa unang pagpaparehistro o paglipat ng rehistro, personal na maghain sa tanggapan ng halalan sa lugar kung saan ka nakatira. Kung taga-Tanauan, Leyte ka, tiyakin muna sa lokal na opisina kung saan maghahain."
+      },
+      "note": {
+        "en": "The May 2025 places on barangay profiles are historical references. They do not tell you where to register or vote today. Never enter an ID or voter details here.",
+        "fil": "Lumang tala lamang ang mga lugar noong Mayo 2025 sa pahina ng barangay. Hindi ito gabay kung saan magpaparehistro o boboto ngayon. Huwag maglagay ng ID o detalye ng botante rito."
+      },
+      "refs": [
+        "oeo",
+        "voteRules",
+        "pia"
+      ],
+      "action": {
+        "en": "Check the COMELEC office directory",
+        "fil": "Tingnan ang direktoryo ng COMELEC"
+      }
+    },
+    {
+      "id": "water-help",
+      "provider": "LMWD • Leyte",
+      "topic": {
+        "en": "Water leak, outage or new connection",
+        "fil": "Tagas, walang tubig o bagong koneksiyon"
+      },
+      "keywords": "water leak leaks no outage supply service new connection application provider pipe broken report interruption LMWD primewater leyte metro tagas tumutulo tubo tulo walang tubig putol mahina presyon bagong linya magpakabit pakabit pagpapakabit koneksyon koneksiyon paano saan ireport reklamo",
+      "summary": {
+        "en": "Check the provider on your latest bill. If you have no bill, ask your barangay or the provider which service covers your address. Coverage can vary within Tanauan.",
+        "fil": "Tingnan ang pangalan ng tagapagbigay ng serbisyo sa pinakabagong bill. Kung walang bill, itanong sa barangay o sa tagapagbigay kung sakop ang inyong address. Maaaring magkaiba ang serbisyo sa bawat lugar sa Tanauan."
+      },
+      "note": {
+        "en": "LMWD lists Tanauan for collections and reports working with PrimeWater Leyte Metro. Neither establishes your provider. Current fees, visits, collection dates and repair times are unverified. No report or account details are taken here.",
+        "fil": "Nasa talaan ng koleksiyon ng LMWD ang Tanauan at may mga gawain ito kasama ang PrimeWater Leyte Metro. Tiyakin pa rin kung sino ang nagseserbisyo sa inyo. Hindi pa tiyak ang mga singil, pagbisita, iskedyul ng koleksiyon at oras ng pagkukumpuni. Walang tinatanggap na ulat o detalye ng account dito."
+      },
+      "refs": [
+        "lmwd",
+        "district"
+      ],
+      "action": {
+        "en": "Read the LMWD charter",
+        "fil": "Basahin ang charter ng LMWD"
+      }
+    },
+    {
+      "id": "waste",
+      "provider": "Barangay • MENRO",
+      "topic": {
+        "en": "Check waste collection",
+        "fil": "Alamin ang koleksiyon ng basura"
+      },
+      "keywords": "trash waste garbage pickup rubbish schedule collection segregation solid waste MENRO barangay basura hakot koleksyon kunin kailan kuha araw saan oras paghihiwalay pagkuha paghakot iskedyul",
+      "summary": {
+        "en": "Look for the latest notice from your barangay. If it is missing or unclear, ask your barangay or the Municipal Environment and Natural Resources Office (MENRO).",
+        "fil": "Hanapin ang pinakabagong abiso ng inyong barangay. Kung wala o malabo ang abiso, magtanong sa barangay o sa Municipal Environment and Natural Resources Office (MENRO)."
+      },
+      "note": {
+        "en": "The 2024 packet describes local coordination and changes. Its cover and signed text give different ordinance numbers. Current legal status and pickup schedules are unverified.",
+        "fil": "Inilalarawan sa dokumento noong 2024 ang lokal na koordinasyon at mga pagbabago. Magkaiba ang numero ng ordinansa sa pabalat at sa nilagdaang teksto. Hindi pa tiyak ang kasalukuyang bisa at iskedyul ng koleksiyon."
+      },
+      "refs": [
+        "packet",
+        "changes"
+      ],
+      "action": {
+        "en": "Read the 2024 waste record (PDF)",
+        "fil": "Basahin ang tala noong 2024 (PDF)"
+      }
+    },
+    {
+      "id": "emergency",
+      "provider": "Unified 911 • GeoRiskPH",
+      "topic": {
+        "en": "Emergency help and preparedness",
+        "fil": "Tulong sa emerhensiya at paghahanda"
+      },
+      "keywords": "911 national hotline call urgent rescue emergency emergencies ambulance police fire preparedness hazards hazardhunterph hazard hunter planning earthquake flood disaster bagyo lindol sakuna baha sunog ambulansya pulis tulong tawag tumawag emerhensiya paghahanda panganib",
+      "summary": {
+        "en": "911 is the national emergency hotline. DILG reported activation in Leyte. This independent guide cannot dispatch help or share your location with responders.",
+        "fil": "Ang 911 ang pambansang numero para sa emerhensiya. Iniulat ng DILG ang pagbubukas ng serbisyo sa Leyte. Hindi makapagpapadala ng tulong o lokasyon mo sa mga tagasagip ang malayang gabay na ito."
+      },
+      "note": {
+        "en": "A result for one location cannot establish safety across a barangay. Do not use it for live warnings, evacuation routes or shelter locations.",
+        "fil": "Hindi matitiyak ang kaligtasan ng buong barangay mula sa resulta ng isang lugar. Huwag itong gamitin para sa kasalukuyang babala, ruta ng paglikas o lokasyon ng masisilungan."
+      },
+      "refs": [
+        "national911",
+        "unified",
+        "hazard",
+        "planning"
+      ],
+      "action": {
+        "en": "Check the national hotline directory",
+        "fil": "Tingnan ang pambansang direktoryo ng hotline"
+      }
+    }
+  ],
+  "window": {
+    "source": "evsu",
+    "starts": "2026-11-16T14:00:00+08:00",
+    "ends": "2027-01-05T17:00:00+08:00",
+    "zone": "Asia/Manila"
+  },
+  "schools": [
+    {
+      "code": "0803748011",
+      "id": "121920",
+      "name": "Bislig Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748017",
+      "id": "121934",
+      "name": "Calogcog Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748018",
+      "id": "121922",
+      "name": "Calsadahay Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748022",
+      "id": "121924",
+      "name": "Catmon Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748023",
+      "id": "121925",
+      "name": "Cogon Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748024",
+      "id": "121936",
+      "name": "Guindag-an Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748028",
+      "id": "191521",
+      "name": "Lapay Elementary School",
+      "ref": "nid21"
+    },
+    {
+      "code": "0803748029",
+      "id": "121926",
+      "name": "Limbuhan Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748033",
+      "id": "121938",
+      "name": "Maghulod Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748034",
+      "id": "121939",
+      "name": "Malaguicay Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748035",
+      "id": "121940",
+      "name": "Maribi Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748036",
+      "id": "121941",
+      "name": "Mohon Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748038",
+      "id": "191516",
+      "name": "Pasil Elementary School",
+      "ref": "nid21"
+    },
+    {
+      "code": "0803748039",
+      "id": "121927",
+      "name": "Picas Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748040",
+      "id": "121932",
+      "name": "Tanauan I Central School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748041",
+      "id": "121945",
+      "name": "Tanauan II Central School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748044",
+      "id": "121942",
+      "name": "Salvador Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748045",
+      "id": "121943",
+      "name": "San Isidro Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748046",
+      "id": "121928",
+      "name": "San Roque Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748047",
+      "id": "121929",
+      "name": "San Victor Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748049",
+      "id": "121944",
+      "name": "Sta. Elena Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748050",
+      "id": "121930",
+      "name": "Sto. Nino Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748052",
+      "id": "121931",
+      "name": "Talolora Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748053",
+      "id": "121933",
+      "name": "Tugop Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748054",
+      "id": "121937",
+      "name": "Kiling Elementary School",
+      "ref": "nid20"
+    },
+    {
+      "code": "0803748055",
+      "id": "191522",
+      "name": "Sacme Elementary School",
+      "ref": "nid21"
+    }
+  ],
+  "election": {
+    "code": "0803748040",
+    "address": "MDRRMO Building, Real Street, Barangay Buntay, Tanauan, Leyte",
+    "email": "leyte.tanauan@comelec.gov.ph",
+    "localHours": null,
+    "localSchedule": null,
+    "starts": "2026-11-10",
+    "through": "2027-07-30",
+    "excluded": [
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-03-25",
+      "2027-03-26",
+      "2027-03-27"
+    ]
+  }
+}

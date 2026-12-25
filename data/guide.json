@@ -1,0 +1,443 @@
+{
+  "psgc": "0803748000",
+  "jurisdiction": "Tanauan, Leyte",
+  "region": "Eastern Visayas",
+  "checked": "2026-12-13",
+  "barangaysAsOf": "2025-07-31",
+  "barangaySource": "https://psa.gov.ph/classification/psgc/barangays/0803748000",
+  "barangays": [
+    {
+      "code": "0803748001",
+      "name": "Ada"
+    },
+    {
+      "code": "0803748002",
+      "name": "Amanluran"
+    },
+    {
+      "code": "0803748003",
+      "name": "Arado"
+    },
+    {
+      "code": "0803748004",
+      "name": "Atipolo"
+    },
+    {
+      "code": "0803748005",
+      "name": "Balud"
+    },
+    {
+      "code": "0803748006",
+      "name": "Bangon"
+    },
+    {
+      "code": "0803748007",
+      "name": "Bantagan"
+    },
+    {
+      "code": "0803748008",
+      "name": "Baras"
+    },
+    {
+      "code": "0803748009",
+      "name": "Binolo"
+    },
+    {
+      "code": "0803748010",
+      "name": "Binongto-an"
+    },
+    {
+      "code": "0803748011",
+      "name": "Bislig"
+    },
+    {
+      "code": "0803748012",
+      "name": "Cabalagnan"
+    },
+    {
+      "code": "0803748013",
+      "name": "Cabarasan Guti"
+    },
+    {
+      "code": "0803748014",
+      "name": "Cabonga-an"
+    },
+    {
+      "code": "0803748015",
+      "name": "Cabuynan"
+    },
+    {
+      "code": "0803748016",
+      "name": "Cahumayhumayan"
+    },
+    {
+      "code": "0803748017",
+      "name": "Calogcog"
+    },
+    {
+      "code": "0803748018",
+      "name": "Calsadahay"
+    },
+    {
+      "code": "0803748019",
+      "name": "Camire"
+    },
+    {
+      "code": "0803748020",
+      "name": "Canbalisara"
+    },
+    {
+      "code": "0803748021",
+      "name": "Catigbian"
+    },
+    {
+      "code": "0803748022",
+      "name": "Catmon"
+    },
+    {
+      "code": "0803748023",
+      "name": "Cogon"
+    },
+    {
+      "code": "0803748024",
+      "name": "Guindag-an"
+    },
+    {
+      "code": "0803748025",
+      "name": "Guingawan"
+    },
+    {
+      "code": "0803748026",
+      "name": "Hilagpad"
+    },
+    {
+      "code": "0803748028",
+      "name": "Lapay"
+    },
+    {
+      "code": "0803748029",
+      "name": "Limbuhan Daku"
+    },
+    {
+      "code": "0803748030",
+      "name": "Limbuhan Guti"
+    },
+    {
+      "code": "0803748031",
+      "name": "Linao"
+    },
+    {
+      "code": "0803748032",
+      "name": "Magay"
+    },
+    {
+      "code": "0803748033",
+      "name": "Maghulod"
+    },
+    {
+      "code": "0803748034",
+      "name": "Malaguicay"
+    },
+    {
+      "code": "0803748035",
+      "name": "Maribi"
+    },
+    {
+      "code": "0803748036",
+      "name": "Mohon"
+    },
+    {
+      "code": "0803748037",
+      "name": "Pago"
+    },
+    {
+      "code": "0803748038",
+      "name": "Pasil"
+    },
+    {
+      "code": "0803748039",
+      "name": "Pikas"
+    },
+    {
+      "code": "0803748040",
+      "name": "Buntay"
+    },
+    {
+      "code": "0803748041",
+      "name": "Canramos"
+    },
+    {
+      "code": "0803748042",
+      "name": "Licod"
+    },
+    {
+      "code": "0803748043",
+      "name": "San Miguel"
+    },
+    {
+      "code": "0803748044",
+      "name": "Salvador"
+    },
+    {
+      "code": "0803748045",
+      "name": "San Isidro"
+    },
+    {
+      "code": "0803748046",
+      "name": "San Roque"
+    },
+    {
+      "code": "0803748047",
+      "name": "San Victor"
+    },
+    {
+      "code": "0803748048",
+      "name": "Santa Cruz"
+    },
+    {
+      "code": "0803748049",
+      "name": "Santa Elena"
+    },
+    {
+      "code": "0803748050",
+      "name": "Santo Niño Pob."
+    },
+    {
+      "code": "0803748051",
+      "name": "Solano"
+    },
+    {
+      "code": "0803748052",
+      "name": "Talolora"
+    },
+    {
+      "code": "0803748053",
+      "name": "Tugop"
+    },
+    {
+      "code": "0803748054",
+      "name": "Kiling"
+    },
+    {
+      "code": "0803748055",
+      "name": "Sacme"
+    }
+  ],
+  "records": [
+    {
+      "id": "water",
+      "psgc": "0803748000",
+      "icon": "drop",
+      "title": "Leyte Metropolitan Water District",
+      "topic": {
+        "en": "Check your water provider",
+        "fil": "Alamin ang tagapagbigay ng tubig"
+      },
+      "keywords": "LMWD tubig bill bayad water utilities bayaran singil bayarin payment babayaran bills pagbayad magbayad pay",
+      "source": "LMWD • Citizen’s Charter §2",
+      "url": "https://lmwd.gov.ph/Website/?page_id=149",
+      "status": "published",
+      "summary": {
+        "en": "The LMWD charter mentions Tanauan. Your current provider and local payment channels are unconfirmed.",
+        "fil": "Binabanggit ng charter ng LMWD ang Tanauan. Hindi pa tiyak ang tagapagbigay sa inyong lugar at kung saan puwedeng magbayad."
+      },
+      "volunteerReview": null,
+      "officialConfirmation": null,
+      "steps": [
+        {
+          "en": "Read the provider name on your latest bill. Without a bill, ask your barangay who serves your address.",
+          "fil": "Tingnan sa pinakabagong bill kung sino ang nagbibigay ng tubig. Kung walang bill, magtanong sa barangay kung sino ang nagseserbisyo sa inyong lugar."
+        },
+        {
+          "en": "Use the number on the bill to confirm where, when and how to pay. Ask for a receipt. Keep your account details private.",
+          "fil": "Tawagan ang numerong nasa bill. Tiyakin kung saan, kailan at paano magbabayad. Humingi ng resibo. Ingatan ang detalye ng account."
+        }
+      ],
+      "contact": null,
+      "hours": null,
+      "fees": null,
+      "requirements": null,
+      "address": null,
+      "verifiedOn": "2026-12-13",
+      "publishedDate": null,
+      "evidence": []
+    },
+    {
+      "id": "civil",
+      "psgc": "0803748000",
+      "icon": "card",
+      "title": "Local Civil Registrar’s Office",
+      "topic": {
+        "en": "Municipal civil registry • 2025 National ID activity",
+        "fil": "Rehistrong sibil • aktibidad sa National ID noong 2025"
+      },
+      "keywords": "LCRO PSA civil birth certificate kapanganakan kasal national ID DSWD rehistro rehistrasyon birth kasal kamatayan death PSA national ID Philippine identification sertipiko sertipikong birth certificate",
+      "source": "PSA Leyte • 5 Nov 2025",
+      "url": "https://rsso08.psa.gov.ph/content/psa-leyte-conducts-inclusive-house-house-registration-senior-citizens-bedridden-and-pwds",
+      "status": "historical",
+      "summary": {
+        "en": "PSA lists the Tanauan, Leyte registrar. The registrar helped coordinate a 2025 National ID campaign, with PSA handling registration. We could not confirm local civil registry steps or ongoing home visits.",
+        "fil": "Nakalista sa PSA ang tagapagrehistro ng Tanauan, Leyte. Tumulong ito noong 2025 sa kampanya para sa National ID. PSA ang nagrehistro. Hindi pa tiyak ang proseso sa rehistrong sibil o kung may pagbisita pa sa bahay."
+      },
+      "volunteerReview": null,
+      "officialConfirmation": null,
+      "steps": null,
+      "contact": null,
+      "hours": null,
+      "fees": null,
+      "requirements": null,
+      "address": null,
+      "verifiedOn": "2026-12-13",
+      "publishedDate": "2025-11-05",
+      "evidence": [
+        {
+          "url": "https://psa.gov.ph/lcr-directory/eastern-visayas",
+          "title": "PSA • Eastern Visayas local registrar directory, Leyte–Tanauan",
+          "publishedDate": null,
+          "verifiedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "psgc": "0803748000",
+      "icon": "bag",
+      "title": "Public Employment Service Office",
+      "topic": {
+        "en": "Jobs and employment assistance",
+        "fil": "Trabaho at tulong sa paghahanap ng trabaho"
+      },
+      "keywords": "PESO trabaho DOLE employment work job hiring hanap trabaho jobseekers employment tulong naghahanap maghanap",
+      "source": "DOLE • Region VIII PESO Directory (2023), p. 2 · PDF",
+      "url": "https://www.ble.dole.gov.ph/wp-content/uploads/2023/02/RO8-PESO-DIRECTORY.pdf#page=2",
+      "status": "historical",
+      "summary": {
+        "en": "DOLE’s regional directory lists a municipal PESO in Tanauan, Leyte. Ask whether it currently accepts job seekers and which services are available. The old contact details have been withheld.",
+        "fil": "Nakalista sa direktoryo ng DOLE ang PESO ng Tanauan, Leyte. Itanong kung tumatanggap pa ng naghahanap ng trabaho at kung anong tulong ang mayroon. Hindi ipinapakita ang lumang impormasyon sa pakikipag-ugnayan."
+      },
+      "volunteerReview": null,
+      "officialConfirmation": null,
+      "steps": null,
+      "contact": null,
+      "hours": null,
+      "fees": null,
+      "requirements": null,
+      "address": null,
+      "verifiedOn": "2026-12-13",
+      "publishedDate": null,
+      "evidence": []
+    },
+    {
+      "id": "land",
+      "psgc": "0803748000",
+      "icon": "map",
+      "title": "Provincial Assessor’s Office",
+      "topic": {
+        "en": "Property records at the provincial level",
+        "fil": "Mga tala ng ari-arian sa lalawigan"
+      },
+      "keywords": "tax declaration amilyar lupa property land tracer Leyte properties property ari arian tax declaration records real estate tax property lookup",
+      "source": "Province of Leyte • Citizen’s Charter, 2nd ed. (2026 file), p. 38 · PDF",
+      "url": "https://leyteprovince.gov.ph/wp-content/uploads/2026/04/CITIZENS-CHARTER-Leyte-2nd-Edition.pdf#page=38",
+      "status": "published",
+      "summary": {
+        "en": "The provincial charter includes Tanauan in the property verification list. Ask the provincial assessor about tracing a property record. Confirm which office holds the document you need. Municipal requirements remain unknown.",
+        "fil": "Kasama ang Tanauan sa listahan ng lalawigan para sa beripikasyon ng ari-arian. Magtanong sa tagatasa ng lalawigan tungkol sa paghahanap ng tala. Tiyakin kung aling opisina ang may hawak ng dokumento. Hindi pa tiyak ang mga kailangan sa munisipyo."
+      },
+      "volunteerReview": null,
+      "officialConfirmation": null,
+      "steps": null,
+      "contact": null,
+      "hours": null,
+      "fees": null,
+      "requirements": null,
+      "address": null,
+      "verifiedOn": "2026-12-13",
+      "publishedDate": null,
+      "evidence": []
+    },
+    {
+      "id": "birth",
+      "psgc": "0803748000",
+      "icon": "card",
+      "title": "PSA Civil Registry System • Tacloban",
+      "topic": {
+        "en": "Get a copy of your birth certificate",
+        "fil": "Kumuha ng kopya ng iyong sertipiko ng kapanganakan"
+      },
+      "keywords": "PSA CRS certificate live birth sariling sertipiko kapanganakan national ID appointment kopya kumuha copy tacloban gaisano civil registry dokumento birth certificate request",
+      "source": "PSA • Appointment advisory",
+      "url": "https://psa.gov.ph/content/public-advisory-109",
+      "publishedDate": "2026-03-26",
+      "verifiedOn": "2026-12-13",
+      "status": "published",
+      "volunteerReview": null,
+      "officialConfirmation": null,
+      "summary": {
+        "en": "For adults requesting their own existing birth record at the PSA outlet in Tacloban. New registrations, late registrations and corrections follow different procedures. This guide does not cover those services.",
+        "fil": "Para sa nasa hustong gulang na kukuha sa PSA Tacloban ng sariling tala ng kapanganakan na nakarehistro na. Iba ang proseso para sa bago o huling pagpaparehistro at pagwawasto."
+      },
+      "steps": [
+        {
+          "en": "Book a free appointment for yourself at PSA Tacloban. Use your own name. Even National ID holders need an appointment under the March 2026 advisory. Slips cannot be transferred.",
+          "fil": "Magpa-appointment nang libre sa PSA Tacloban gamit ang sarili mong pangalan. Ayon sa abiso noong Marso 2026, kailangan din ito ng may National ID. Hindi maaaring ipagamit sa iba ang slip."
+        },
+        {
+          "en": "Bring your original valid ID accepted by PSA and a printed or electronic appointment slip. Check accepted IDs and holiday changes with PSA before travelling.",
+          "fil": "Dalhin ang orihinal na valid ID na tinatanggap ng PSA at ang naka-print o elektronikong appointment slip. Tiyakin sa PSA ang tinatanggap na ID at mga pagbabago sa iskedyul bago bumiyahe."
+        },
+        {
+          "en": "At the outlet, fill in the white birth certificate application form and get a queue ticket. Follow staff instructions when your number is called.",
+          "fil": "Sa outlet, sagutan ang puting application form para sa birth certificate at kumuha ng numero sa pila. Sundin ang tagubilin ng kawani kapag tinawag ang numero mo."
+        },
+        {
+          "en": "Confirm the counter fee with PSA before paying. Keep your receipt and follow the outlet’s instructions for claiming your copy.",
+          "fil": "Tiyakin sa PSA ang bayad bago magbayad sa counter. Itago ang resibo at sundin ang tagubilin sa pagkuha ng kopya."
+        }
+      ],
+      "contact": "(053) 888-2770",
+      "address": "2/F Gaisano Capital Real, Lot 387 Real Street, Barangay 52, Tacloban City, Leyte 6500",
+      "hours": {
+        "en": "Monday–Friday, 8 AM–5 PM (PSA Region VIII, 16 March 2026). Confirm your slot and any holiday changes.",
+        "fil": "Lunes–Biyernes, 8 AM–5 PM (PSA Rehiyon VIII, 16 Marso 2026). Tiyakin ang nakatakdang oras at mga pagbabago tuwing pista opisyal."
+      },
+      "fees": null,
+      "requirements": {
+        "en": "Original accepted valid ID and printed or electronic appointment slip",
+        "fil": "Orihinal na valid ID na tinatanggap ng PSA at naka-print o elektronikong appointment slip"
+      },
+      "evidence": [
+        {
+          "url": "https://psa.gov.ph/directory/census-serbilis-center-visayas",
+          "title": "PSA • Visayas CRS outlet directory, Tacloban",
+          "publishedDate": null,
+          "verifiedOn": "2026-12-13"
+        },
+        {
+          "url": "https://appointment.psa.gov.ph/",
+          "title": "PSA • Appointment system",
+          "publishedDate": null,
+          "verifiedOn": "2026-12-13"
+        },
+        {
+          "url": "https://psa.gov.ph/birth-certificate",
+          "title": "PSA • Birth certificate service",
+          "publishedDate": null,
+          "verifiedOn": "2026-12-13"
+        },
+        {
+          "url": "https://rsso08.psa.gov.ph/system/files/publication/Citizens%20Charter%20Handbook%202025%201st%20Edition.pdf#page=55",
+          "title": "PSA Region VIII • 2025 Citizen’s Charter, service 4, pp. 55–56, 68, 74 · PDF",
+          "publishedDate": null,
+          "verifiedOn": "2026-12-13"
+        },
+        {
+          "url": "https://rsso08.psa.gov.ph/content/psa-regional-and-provincial-statistical-offices-eastern-visayas-implement-flexible-work",
+          "title": "PSA Region VIII • CRS hours",
+          "publishedDate": "2026-03-16",
+          "verifiedOn": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

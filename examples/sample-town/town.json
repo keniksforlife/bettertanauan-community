@@ -1,0 +1,33 @@
+{
+  "title": "Demo Bay",
+  "barangays": [
+    "Example North",
+    "Example South"
+  ],
+  "services": [
+    {
+      "en": [
+        "Library card",
+        "Ask the sample library desk which ID to bring."
+      ],
+      "fil": [
+        "Kard sa aklatan",
+        "Itanong sa aklatan kung anong ID ang kailangan."
+      ]
+    },
+    {
+      "en": [
+        "Garden club",
+        "Ask the example community center about the next meeting."
+      ],
+      "fil": [
+        "Pangkat sa paghahalaman",
+        "Itanong sa sentro ng komunidad kung kailan ang susunod na pulong."
+      ]
+    }
+  ],
+  "exampleOfficials": [
+    "Demo Chair North",
+    "Demo Chair South"
+  ]
+}

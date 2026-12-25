@@ -1,0 +1,35 @@
+{
+  "name": "bettertanauan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "CC0-1.0",
+  "scripts": {
+    "build": "node scripts/evidence.mjs && tsc && node scripts/build.mjs",
+    "test": "npm run build:live && npm run build:sample && npm run test:routes",
+    "dev": "vite --host 127.0.0.1",
+    "evidence": "node scripts/evidence.mjs",
+    "build:live": "npm run build && node scripts/live.mjs",
+    "build:sample": "node scripts/template.mjs",
+    "lint": "node scripts/lint.mjs && tsc && npm run evidence",
+    "test:routes": "node --test --test-concurrency=3 --test-timeout=180000 tests/*.test.mjs",
+    "test:print": "node scripts/print-check.mjs",
+    "directory:review": "node scripts/build.mjs --review-directory"
+  },
+  "dependencies": {
+    "lucide-react": "0.575.0",
+    "preact": "10.29.8",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "ajv": "8.20.0",
+    "axe-core": "4.14.1",
+    "playwright-core": "1.66.0",
+    "prettier": "3.10.2",
+    "typescript": "6.0.3",
+    "vite": "8.4.2"
+  }
+}

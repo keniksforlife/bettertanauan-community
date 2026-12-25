@@ -1,0 +1,389 @@
+{
+  "psgc": "0803748000",
+  "edition": "2025-07-31",
+  "checked": "2026-12-13",
+  "census": 2024,
+  "source": "https://psa.gov.ph/classification/psgc/barangays/0803748000",
+  "table": "https://rsso08.psa.gov.ph/system/files/attachment-dir/2024POPCEN_Tanauan.pdf#page=3",
+  "population": 60212,
+  "rows": [
+    {
+      "name": "Ada",
+      "code": "0803748001",
+      "category": "Rural",
+      "population": 403,
+      "tablePopulation": 403
+    },
+    {
+      "name": "Amanluran",
+      "code": "0803748002",
+      "category": "Rural",
+      "population": 492,
+      "tablePopulation": 492
+    },
+    {
+      "name": "Arado",
+      "code": "0803748003",
+      "category": "Rural",
+      "population": 404,
+      "tablePopulation": 404
+    },
+    {
+      "name": "Atipolo",
+      "code": "0803748004",
+      "category": "Rural",
+      "population": 939,
+      "tablePopulation": 939
+    },
+    {
+      "name": "Balud",
+      "code": "0803748005",
+      "category": "Rural",
+      "population": 219,
+      "tablePopulation": 219
+    },
+    {
+      "name": "Bangon",
+      "code": "0803748006",
+      "category": "Rural",
+      "population": 870,
+      "tablePopulation": 870
+    },
+    {
+      "name": "Bantagan",
+      "code": "0803748007",
+      "category": "Rural",
+      "population": 430,
+      "tablePopulation": 430
+    },
+    {
+      "name": "Baras",
+      "code": "0803748008",
+      "category": "Rural",
+      "population": 485,
+      "tablePopulation": 485
+    },
+    {
+      "name": "Binolo",
+      "code": "0803748009",
+      "category": "Rural",
+      "population": 394,
+      "tablePopulation": 394
+    },
+    {
+      "name": "Binongto-an",
+      "code": "0803748010",
+      "category": "Rural",
+      "population": 571,
+      "tablePopulation": 571
+    },
+    {
+      "name": "Bislig",
+      "code": "0803748011",
+      "category": "Rural",
+      "population": 2103,
+      "tablePopulation": 2103
+    },
+    {
+      "name": "Cabalagnan",
+      "code": "0803748012",
+      "category": "Rural",
+      "population": 542,
+      "tablePopulation": 542
+    },
+    {
+      "name": "Cabarasan Guti",
+      "code": "0803748013",
+      "category": "Rural",
+      "population": 407,
+      "tablePopulation": 407
+    },
+    {
+      "name": "Cabonga-an",
+      "code": "0803748014",
+      "category": "Rural",
+      "population": 375,
+      "tablePopulation": 375
+    },
+    {
+      "name": "Cabuynan",
+      "code": "0803748015",
+      "category": "Rural",
+      "population": 3070,
+      "tablePopulation": 3070
+    },
+    {
+      "name": "Cahumayhumayan",
+      "code": "0803748016",
+      "category": "Rural",
+      "population": 859,
+      "tablePopulation": 859
+    },
+    {
+      "name": "Calogcog",
+      "code": "0803748017",
+      "category": "Rural",
+      "population": 959,
+      "tablePopulation": 959
+    },
+    {
+      "name": "Calsadahay",
+      "code": "0803748018",
+      "category": "Rural",
+      "population": 1076,
+      "tablePopulation": 1076
+    },
+    {
+      "name": "Camire",
+      "code": "0803748019",
+      "category": "Rural",
+      "population": 780,
+      "tablePopulation": 780
+    },
+    {
+      "name": "Canbalisara",
+      "code": "0803748020",
+      "category": "Rural",
+      "population": 707,
+      "tablePopulation": 707
+    },
+    {
+      "name": "Catigbian",
+      "code": "0803748021",
+      "category": "Rural",
+      "population": 237,
+      "tablePopulation": 237
+    },
+    {
+      "name": "Catmon",
+      "code": "0803748022",
+      "category": "Rural",
+      "population": 1226,
+      "tablePopulation": 1226
+    },
+    {
+      "name": "Cogon",
+      "code": "0803748023",
+      "category": "Rural",
+      "population": 750,
+      "tablePopulation": 750
+    },
+    {
+      "name": "Guindag-an",
+      "code": "0803748024",
+      "category": "Rural",
+      "population": 1114,
+      "tablePopulation": 1114
+    },
+    {
+      "name": "Guingawan",
+      "code": "0803748025",
+      "category": "Rural",
+      "population": 820,
+      "tablePopulation": 820
+    },
+    {
+      "name": "Hilagpad",
+      "code": "0803748026",
+      "category": "Rural",
+      "population": 403,
+      "tablePopulation": 403
+    },
+    {
+      "name": "Lapay",
+      "code": "0803748028",
+      "category": "Rural",
+      "population": 812,
+      "tablePopulation": 812
+    },
+    {
+      "name": "Limbuhan Daku",
+      "code": "0803748029",
+      "category": "Rural",
+      "population": 610,
+      "tablePopulation": 610
+    },
+    {
+      "name": "Limbuhan Guti",
+      "code": "0803748030",
+      "category": "Rural",
+      "population": 837,
+      "tablePopulation": 837
+    },
+    {
+      "name": "Linao",
+      "code": "0803748031",
+      "category": "Rural",
+      "population": 583,
+      "tablePopulation": 583
+    },
+    {
+      "name": "Magay",
+      "code": "0803748032",
+      "category": "Rural",
+      "population": 741,
+      "tablePopulation": 741
+    },
+    {
+      "name": "Maghulod",
+      "code": "0803748033",
+      "category": "Rural",
+      "population": 604,
+      "tablePopulation": 604
+    },
+    {
+      "name": "Malaguicay",
+      "code": "0803748034",
+      "category": "Rural",
+      "population": 1272,
+      "tablePopulation": 1272
+    },
+    {
+      "name": "Maribi",
+      "code": "0803748035",
+      "category": "Rural",
+      "population": 1483,
+      "tablePopulation": 1483
+    },
+    {
+      "name": "Mohon",
+      "code": "0803748036",
+      "category": "Rural",
+      "population": 1223,
+      "tablePopulation": 1223
+    },
+    {
+      "name": "Pago",
+      "code": "0803748037",
+      "category": "Rural",
+      "population": 4129,
+      "tablePopulation": 4129
+    },
+    {
+      "name": "Pasil",
+      "code": "0803748038",
+      "category": "Rural",
+      "population": 453,
+      "tablePopulation": 453
+    },
+    {
+      "name": "Pikas",
+      "code": "0803748039",
+      "category": "Rural",
+      "population": 758,
+      "tablePopulation": 758
+    },
+    {
+      "name": "Buntay",
+      "code": "0803748040",
+      "category": "Rural",
+      "population": 827,
+      "tablePopulation": 827
+    },
+    {
+      "name": "Canramos",
+      "code": "0803748041",
+      "category": "Rural",
+      "population": 3347,
+      "tablePopulation": 3347
+    },
+    {
+      "name": "Licod",
+      "code": "0803748042",
+      "category": "Rural",
+      "population": 1170,
+      "tablePopulation": 1170
+    },
+    {
+      "name": "San Miguel",
+      "code": "0803748043",
+      "category": "Rural",
+      "population": 1358,
+      "tablePopulation": 1358
+    },
+    {
+      "name": "Salvador",
+      "code": "0803748044",
+      "category": "Rural",
+      "population": 1262,
+      "tablePopulation": 1262
+    },
+    {
+      "name": "San Isidro",
+      "code": "0803748045",
+      "category": "Rural",
+      "population": 977,
+      "tablePopulation": 977
+    },
+    {
+      "name": "San Roque",
+      "code": "0803748046",
+      "category": "Rural",
+      "population": 3542,
+      "tablePopulation": 3542
+    },
+    {
+      "name": "San Victor",
+      "code": "0803748047",
+      "category": "Rural",
+      "population": 1256,
+      "tablePopulation": 1256
+    },
+    {
+      "name": "Santa Cruz",
+      "code": "0803748048",
+      "category": "Rural",
+      "population": 708,
+      "tablePopulation": 708
+    },
+    {
+      "name": "Santa Elena",
+      "code": "0803748049",
+      "category": "Rural",
+      "population": 1330,
+      "tablePopulation": 1330
+    },
+    {
+      "name": "Santo Niño Pob.",
+      "code": "0803748050",
+      "category": "Urban",
+      "population": 3653,
+      "tablePopulation": 3653
+    },
+    {
+      "name": "Solano",
+      "code": "0803748051",
+      "category": "Rural",
+      "population": 631,
+      "tablePopulation": 631
+    },
+    {
+      "name": "Talolora",
+      "code": "0803748052",
+      "category": "Rural",
+      "population": 931,
+      "tablePopulation": 931
+    },
+    {
+      "name": "Tugop",
+      "code": "0803748053",
+      "category": "Rural",
+      "population": 1111,
+      "tablePopulation": 1111
+    },
+    {
+      "name": "Kiling",
+      "code": "0803748054",
+      "category": "Rural",
+      "population": 1244,
+      "tablePopulation": 1244
+    },
+    {
+      "name": "Sacme",
+      "code": "0803748055",
+      "category": "Rural",
+      "population": 2725,
+      "tablePopulation": 2725
+    }
+  ]
+}
