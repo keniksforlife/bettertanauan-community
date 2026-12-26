@@ -786,6 +786,16 @@ export default function App() {
             <button onClick={() => correct()}>{suggest}</button>
           </div>
         )}
+        {!q.trim() && (
+          <div className="wrap residentIndexes">
+            <a href={t("./barangays/", "./fil/barangays/")}>
+              {t("Browse barangay pages", "Mga pahina ng barangay")} ›
+            </a>
+            <a href={t("./services/", "./fil/services/")}>
+              {t("Browse service pages", "Mga pahina ng serbisyo")} ›
+            </a>
+          </div>
+        )}
       </main>
       <footer>
         <div className="wrap">

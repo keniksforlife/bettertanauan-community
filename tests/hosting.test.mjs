@@ -10,8 +10,11 @@ test("Static hosting at root and repository path, both languages, home and direc
   const html = await readFile("dist/index.html");
   assert.deepEqual((await readdir("dist")).sort(), [
     "about-tanauan",
-
+    "barangays",
+    "fil",
     "index.html",
+    "services",
+    "share.png",
   ]);
   assert.doesNotMatch(
     html.toString(),

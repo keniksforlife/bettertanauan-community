@@ -1,10 +1,13 @@
+import { residentManifest } from "./resident-pages.mjs";
 import { mkdir, readFile, writeFile, readdir, rm } from "node:fs/promises";
 import assert from "node:assert/strict";
 import { dirname } from "node:path";
 const origin = "https://bettertanauan-leyte.pages.dev";
-const paths = ["/", "/about-tanauan/", "/about-tanauan/fil/"];
+const townPaths = ["/about-tanauan/", "/about-tanauan/fil/"];
+const paths = ["/", ...townPaths, ...residentManifest.map((p) => p.path)];
 const allowed = [
   ...paths.map((p) => p.slice(1) + "index.html"),
+  "share.png",
 
   ...[
     "assumption-church-2025-1280",
@@ -32,21 +35,46 @@ for (const name of allowed) {
     continue;
   }
   const path = "/" + name.slice(0, -10);
+  const pageMeta = residentManifest.find((p) => p.path === path);
+  const alternates = pageMeta
+    ? [
+        ["en", pageMeta.lang === "en" ? path : pageMeta.other],
+        ["fil", pageMeta.lang === "fil" ? path : pageMeta.other],
+      ]
+    : [
+        ["en", townPaths[0]],
+        ["fil", townPaths[1]],
+      ];
   const links =
     path === "/"
       ? '<meta name="description" content="Find services, local offices, schools and all 54 barangays of Tanauan, Leyte in English and Filipino. Independent community guide.">'
-      : ["en", "fil"]
+      : alternates
           .map(
-            (lang, i) =>
+            ([lang, alt]) =>
               '<link rel="alternate" hreflang="' +
               lang +
               '" href="' +
               origin +
-              paths[i + 1] +
+              alt +
               '">',
           )
           .join("");
   const page = bytes.toString();
+  const title = page.match(/<title>(.*?)<\/title>/)?.[1] ?? "BetterTanauan";
+  const description =
+    page.match(/<meta name="description" content="([^"]*)"/)?.[1] ??
+    "Independent bilingual community guide for Tanauan, Leyte.";
+  const social =
+    '<meta property="og:type" content="website"><meta property="og:site_name" content="BetterTanauan"><meta property="og:title" content="' +
+    title.replaceAll('"', "&quot;") +
+    '"><meta property="og:description" content="' +
+    description +
+    '"><meta property="og:url" content="' +
+    origin +
+    path +
+    '"><meta property="og:image" content="' +
+    origin +
+    '/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="BetterTanauan, independent community guide for Tanauan, Leyte">';
   assert(page.includes("noindex,nofollow"));
   await save(
     name,
@@ -59,6 +87,7 @@ for (const name of allowed) {
           path +
           '">' +
           links +
+          social +
           "</head>",
       ),
   );

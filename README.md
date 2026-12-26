@@ -14,9 +14,9 @@ npm run build
 python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 ```
 
-Open <http://127.0.0.1:4173/>. Try `/#/barangay/0803748046`, `/?lang=fil#/local/schools`, `/about-tanauan/` and `/about-tanauan/fil/`. Those two town pages work without JavaScript. The home page includes an offline fallback. Each barangay links to the official DILG directory. No local copy of the barangay roster is required or downloaded in the background. External sources need internet access. Keep the entire output directory together.
+Open <http://127.0.0.1:4173/>. Try `/#/barangay/0803748046`, `/?lang=fil#/local/schools`, `/about-tanauan/` and `/about-tanauan/fil/`. The town pages, 54 barangay summaries and 17 service guides have standalone English and Filipino pages that work without JavaScript. Try `/barangays/san-roque/`, `/services/birth/`, and `/fil/services/birth/`. The existing interactive hash links remain supported. The home page includes an offline fallback. Each barangay links to the official DILG directory. No local copy of the barangay roster is required or downloaded in the background. External sources need internet access. Keep the entire output directory together.
 
-`npm run dev` starts Vite for editing the app shell. Use the compiled server above for generated town pages, fallback and final styles. The production build is static. The suggestion tool saves a draft on the resident’s device and does not send it to a server.
+`npm run dev` starts Vite for editing the app shell. Use the compiled server above for generated town pages, fallback and final styles. The production build is static. The suggestion tool saves a draft on the resident’s device and does not send it to a server. To submit a public correction, residents can manually open the GitHub issue form. Never include private information or paste identifying details. Forks should update the issue destination and canonical origin before publishing.
 
 ## Run the checks
 
@@ -32,28 +32,30 @@ npm run test:print
 
 An installed Chromium can also be selected with `CHROMIUM_PATH`. Set `WEBKIT_PATH` to a compatible Playwright WebKit launcher to run the optional WebKit check. Inspect skipped tests and record any limits. Print samples and screenshots stay in ignored `test-results/`. Check a physical phone before relying on desktop emulation for touch or device-specific behavior.
 
-| Command | Result |
-| --- | --- |
-| `npm run evidence` | Validates local evidence and cross-checks the PSA import |
-| `npm run build` | Generates six static files in `dist/` with noindex for review |
-| `npm run build:live` | Rebuilds and creates `dist-live/` with production canonical URLs, headers, 404 page, robots and sitemap |
-| `npm run build:sample` | Creates only the fictional demo in `dist-sample/` |
-| `npm test` | Builds the production candidate and sample, then runs unit, route, accessibility and browser checks |
+| Command                | Result                                                                                                  |
+| ---------------------- | ------------------------------------------------------------------------------------------------------- |
+| `npm run evidence`     | Validates local evidence and cross-checks the PSA import                                                |
+| `npm run build`        | Generates interactive and bilingual resident pages in `dist/` with noindex for review                   |
+| `npm run build:live`   | Rebuilds and creates `dist-live/` with production canonical URLs, headers, 404 page, robots and sitemap |
+| `npm run build:sample` | Creates only the fictional demo in `dist-sample/`                                                       |
+| `npm test`             | Builds the production candidate and sample, then runs unit, route, accessibility and browser checks     |
+
+See the [SEO and resident page guide](docs/SEO.md) for canonical URLs, sitemap validation and future indexing checks.
 
 No command above publishes files. Noindex is a crawler preference. Keep unreleased previews behind access controls.
 
 ## Where to edit
 
-| Location | What it controls |
-| --- | --- |
-| `data/guide.json`, `data/community.json` | Services, offices, sources, dates, municipal scope and 54 barangays |
-| `data/places.json`, `data/council.json`, `data/census.json` | Household counts, empty role slots, census comparisons and historical joins |
-| `src/App.tsx`, `src/routes.ts`, `src/guide.ts` | Navigation, language, search aliases and direct links |
-| `src/local.ts`, `src/chapels.ts`, `src/LocalGuide.jsx`, `src/ChapelGuide.jsx` | Schools, festivals, parish and chapel records |
+| Location                                                                                              | What it controls                                                                 |
+| ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| `data/guide.json`, `data/community.json`                                                              | Services, offices, sources, dates, municipal scope and 54 barangays              |
+| `data/places.json`, `data/council.json`, `data/census.json`                                           | Household counts, empty role slots, census comparisons and historical joins      |
+| `src/App.tsx`, `src/routes.ts`, `src/guide.ts`                                                        | Navigation, language, search aliases and direct links                            |
+| `src/local.ts`, `src/chapels.ts`, `src/LocalGuide.jsx`, `src/ChapelGuide.jsx`                         | Schools, festivals, parish and chapel records                                    |
 | `src/Feature.jsx`, `src/Neighborhood.jsx`, `src/Community.jsx`, `src/Details.jsx`, `src/Officers.jsx` | Profile narratives, service steps, public office details and verification labels |
-| `src/Schedule.jsx`, `src/Highlights.jsx` | Parish notices, Philippine-time boundaries and home highlights |
-| `town/`, `index.html`, `scripts/fallback.mjs` | Static profile pages, image sources and the no-JavaScript fallback |
-| `scripts/build.mjs`, `scripts/live.mjs` | Vite and Preact bundle, static outputs, size limits and live SEO |
+| `src/Schedule.jsx`, `src/Highlights.jsx`                                                              | Parish notices, Philippine-time boundaries and home highlights                   |
+| `town/`, `index.html`, `scripts/fallback.mjs`                                                         | Static profile pages, image sources and the no-JavaScript fallback               |
+| `scripts/build.mjs`, `scripts/live.mjs`, `scripts/resident-pages.mjs`                                 | Vite and Preact bundle, static outputs, size limits and live SEO                 |
 
 ## Official directory
 

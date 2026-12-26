@@ -1,3 +1,4 @@
+import { writeResidentPages } from "./resident-pages.mjs";
 import { fallback } from "./fallback.mjs";
 import { build } from "vite";
 import { cp, mkdir, readFile, writeFile, readdir } from "node:fs/promises";
@@ -62,4 +63,9 @@ for (const lang of ["en", "fil"]) {
     out + "/about-tanauan/" + (lang === "fil" ? "fil/" : "") + "index.html",
     content.replace("<!--style-->", () => "<style>" + css + "</style>"),
   );
+}
+
+if (!reviewed) {
+  await writeResidentPages(out);
+  await cp("town/share.png", out + "/share.png");
 }
