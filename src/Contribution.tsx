@@ -192,6 +192,27 @@ export default function Contribution({
           )}
         </p>
       </div>
+      <p className="fine">
+        {t(
+          "Want to share a public correction?",
+          "Nais magbahagi ng pampublikong pagwawasto?",
+        )}{" "}
+        <a
+          href="https://github.com/keniksforlife/bettertanauan-community/issues/new?template=resident-correction.yml"
+          target="_blank"
+          rel="noreferrer"
+        >
+          {t(
+            "Open the public GitHub issue form",
+            "Buksan ang pampublikong GitHub issue form",
+          )}
+        </a>
+        .{" "}
+        {t(
+          "GitHub account required. Do not include private information; this draft is not transmitted.",
+          "Kailangan ng GitHub account. Huwag magbahagi ng pribadong impormasyon; hindi ipinapadala ang burador na ito.",
+        )}
+      </p>
       {!preview ? (
         <>
           <label>

@@ -3049,3 +3049,16 @@ dialog {
 }
 
 /*$vite$:1*/
+
+.residentIndexes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+  margin-block-end: 1rem;
+}
+.residentIndexes a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  font-weight: 650;
+}

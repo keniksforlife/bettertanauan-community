@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#103657"/>
+  <rect y="0" width="1200" height="8" fill="#ffbb44"/>
+  <circle cx="1010" cy="140" r="82" fill="#ffca56"/>
+  <path d="M720 287 Q840 228 960 289 T1200 289 L1200 630 L720 630Z" fill="#086f7a"/>
+  <path d="M720 402 Q840 343 960 403 T1200 403 L1200 630 L720 630Z" fill="#0b5268"/>
+  <path d="M720 505 Q840 446 960 506 T1200 506 L1200 630 L720 630Z" fill="#78d8cc"/>
+  <g fill="white" font-family="Arial, Helvetica, sans-serif">
+    <text x="70" y="103" font-size="27" font-weight="bold" letter-spacing="4">TANAUAN, LEYTE • PHILIPPINES</text>
+    <text x="67" y="245" font-size="79" font-weight="bold" letter-spacing="-4">Better<tspan fill="#7de2d7">Tanauan</tspan></text>
+    <text x="72" y="320" font-size="34" font-weight="bold">Your independent community guide</text>
+    <text x="72" y="374" font-size="30" fill="#c0e9e6">Malayang gabay ng komunidad</text>
+    <text x="72" y="498" font-size="25">Barangays • Services • Schools • Local history</text>
+    <text x="72" y="549" font-size="22" fill="#c0e9e6">English &amp; Filipino • Volunteer project</text>
+  </g>
+</svg>

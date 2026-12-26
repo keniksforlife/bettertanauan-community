@@ -34,6 +34,16 @@ jobs:
           npm run build:live
           find dist-live -type f -print0 | sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/after"
           diff -u "$RUNNER_TEMP/before" "$RUNNER_TEMP/after"
+      - name: Match the independently reviewable file allowlist
+        run: |
+          find dist-live -type f -printf '%P\n' | LC_ALL=C sort > "$RUNNER_TEMP/actual"
+          diff -u docs/production-files.txt "$RUNNER_TEMP/actual"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public-manifest
+          path: docs/production-files.txt
+          if-no-files-found: error
+          retention-days: 1
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: public-site
@@ -52,6 +62,10 @@ jobs:
         with:
           name: public-site
           path: site
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: public-manifest
+          path: manifest
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '24.24.0'
@@ -59,8 +73,7 @@ jobs:
         run: |
           find site -mindepth 1 ! -type d ! -type f -print | (! grep .)
           find site -type f -printf '%P\n' | LC_ALL=C sort > "$RUNNER_TEMP/actual"
-          printf '%s\n' 404.html _headers about-tanauan/fil/index.html about-tanauan/index.html about-tanauan/photos/assumption-church-2025-{1280,640}.webp about-tanauan/photos/church-historical-marker-2025-640.webp index.html robots.txt sitemap.xml | LC_ALL=C sort > "$RUNNER_TEMP/expected"
-          diff -u "$RUNNER_TEMP/expected" "$RUNNER_TEMP/actual"
+          diff -u manifest/production-files.txt "$RUNNER_TEMP/actual"
           npm install --prefix "$RUNNER_TEMP/cli" --ignore-scripts --no-audit --no-fund --save-exact wrangler@4.177.0
           "$RUNNER_TEMP/cli/node_modules/.bin/wrangler" --version
       - name: Confirm protected tip
@@ -77,7 +90,15 @@ jobs:
           ./cli/node_modules/.bin/wrangler pages deploy "$GITHUB_WORKSPACE/site" --project-name=bettertanauan-leyte --branch=main --commit-hash="$GITHUB_SHA"
       - name: Verify production bytes
         run: |
-          for path in / /about-tanauan/ /about-tanauan/fil/; do
-            curl --fail --silent --show-error --retry 4 "https://bettertanauan-leyte.pages.dev$path?rev=$GITHUB_SHA" > "$RUNNER_TEMP/page"
-            cmp "$RUNNER_TEMP/page" "site${path}index.html"
-          done
+          while IFS= read -r file; do
+            case "$file" in
+              _headers|404.html) continue ;;
+              *index.html) path="${file%index.html}" ;;
+              *) path="$file" ;;
+            esac
+            curl --fail --silent --show-error --retry 4 "https://bettertanauan-leyte.pages.dev/$path?rev=$GITHUB_SHA" > "$RUNNER_TEMP/page"
+            cmp "$RUNNER_TEMP/page" "site/$file"
+          done < manifest/production-files.txt
+          status=$(curl --silent --show-error -w '%{http_code}' -o "$RUNNER_TEMP/missing" "https://bettertanauan-leyte.pages.dev/not-found-$GITHUB_SHA/")
+          test "$status" = 404
+          cmp "$RUNNER_TEMP/missing" site/404.html

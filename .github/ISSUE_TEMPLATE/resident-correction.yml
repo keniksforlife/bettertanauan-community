@@ -1,0 +1,36 @@
+name: Resident information correction
+description: Help improve a public fact, local guide, translation, or missing search term.
+title: "[Correction]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        BetterTanauan is an independent, volunteer community guide. Do not include private records, IDs, personal contacts, attachments containing personal data, or emergency requests. For emergencies call 911. A correction is reviewed before publication.
+  - type: input
+    id: page
+    attributes:
+      label: Page or topic (Tanauan, Leyte)
+      placeholder: e.g. Barangay San Roque / birth certificate guide
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What needs to change?
+      description: Explain the public information that is inaccurate, outdated, missing, or confusing. Do not include personal details.
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Public source or issuing office
+      description: Link to the dated source, or identify the public office if you do not have a link.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy and scope
+      options:
+        - label: This report is about public information in Tanauan, Leyte, and contains no private records or personal identifying information.
+          required: true
