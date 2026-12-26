@@ -2,7 +2,7 @@
 
 ## Bilingual resident page candidate
 
-Adds 146 lightweight resident pages and directories in English and Filipino, for 149 canonical pages total with the existing home and town profiles. Preserves interactive hash routes, includes official source dates, adds metadata and a shared social graphic, and provides a public correction issue form without transmitting private drafts. The reviewed file manifest and inert deployment example cover the enlarged static output. No production deployment is implied.
+Adds 146 lightweight resident pages and directories in English and Filipino, for 149 canonical pages total with the existing home and town profiles. Preserves interactive hash routes, includes official source dates, adds metadata and a shared social graphic, and provides a public correction issue form without transmitting private drafts. The reviewed file manifest and inert deployment example cover the enlarged static output. The owner-approved solo-maintainer PR policy retains required CI and branch protections; independent review returns before any additional write collaborator is added. No production deployment is implied.
 
 ## Earlier source release
 
